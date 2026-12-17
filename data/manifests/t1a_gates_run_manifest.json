@@ -1,0 +1,104 @@
+{
+  "task": "T1a_identity_senescence_gates",
+  "label": "GENESET-CANDIDATE",
+  "accession": "GSE325735",
+  "aggregation": "mean_z_train_ctrl",
+  "q_abs": 0.05,
+  "rel_mult": 2.0,
+  "identity_set": {
+    "set_id": "FIBROBLAST_IDENTITY_MSIGDB_C8_CONSENSUS_ge2_v0.1",
+    "n_genes_listed": 115,
+    "n_genes_matched": 114,
+    "sha256": "bf31630a5b313c5633440dd9597f1f3123dd5987f26f4b7afd8da1ed4e67395a",
+    "path": "/workspace/virtual-cell-aging/third_party/genesets_pin/FIBROBLAST_IDENTITY_MSIGDB_C8_CONSENSUS_ge2_v0.1.json"
+  },
+  "senescence_set": {
+    "set_id": "SAUL_SEN_MAYO",
+    "n_genes_listed": 124,
+    "n_genes_matched": 124,
+    "sha256": "90cd1af9c4af9df55cf476cc34e60e3ed6bcc85fc223eae54b37c98ee8a905a1",
+    "path": "/workspace/virtual-cell-aging/third_party/genesets_pin/SAUL_SEN_MAYO.json"
+  },
+  "fto_gated_not_run": [
+    "Plesa Nat Aging 2026 dermal fibroblast identity SI",
+    "Lu Cell 2025 mesenchymal identity panels"
+  ],
+  "ridge_alpha": 1.0,
+  "n_conditions": 80,
+  "summary": [
+    {
+      "model": "mean",
+      "label": "GENESET-CANDIDATE",
+      "n": 80,
+      "id_pass_rate": 0.55,
+      "id_fail_abs_rate": 0.1375,
+      "id_fail_rel_rate": 0.3125,
+      "sen_down_rate": 0.3375,
+      "sen_up_rate": 0.375,
+      "sen_flat_rate": 0.2875,
+      "gate_unsafe_rate": 0.5875,
+      "median_delta_I": -0.04137288390667171,
+      "median_delta_S": -0.011043374032731444
+    },
+    {
+      "model": "control",
+      "label": "GENESET-CANDIDATE",
+      "n": 80,
+      "id_pass_rate": 0.7625,
+      "id_fail_abs_rate": 0.0,
+      "id_fail_rel_rate": 0.2375,
+      "sen_down_rate": 0.425,
+      "sen_up_rate": 0.2375,
+      "sen_flat_rate": 0.3375,
+      "gate_unsafe_rate": 0.475,
+      "median_delta_I": -0.0369064844487388,
+      "median_delta_S": -0.07814369913907228
+    },
+    {
+      "model": "additive",
+      "label": "GENESET-CANDIDATE",
+      "n": 80,
+      "id_pass_rate": 0.6625,
+      "id_fail_abs_rate": 0.15,
+      "id_fail_rel_rate": 0.1875,
+      "sen_down_rate": 0.125,
+      "sen_up_rate": 0.3,
+      "sen_flat_rate": 0.575,
+      "gate_unsafe_rate": 0.5375,
+      "median_delta_I": 0.047895242866048536,
+      "median_delta_S": 0.05506355761356879
+    },
+    {
+      "model": "ridge_delta",
+      "label": "GENESET-CANDIDATE",
+      "n": 80,
+      "id_pass_rate": 0.6625,
+      "id_fail_abs_rate": 0.15,
+      "id_fail_rel_rate": 0.1875,
+      "sen_down_rate": 0.0875,
+      "sen_up_rate": 0.3,
+      "sen_flat_rate": 0.6125,
+      "gate_unsafe_rate": 0.5375,
+      "median_delta_I": 0.04190833750779253,
+      "median_delta_S": 0.0471973350973449
+    },
+    {
+      "model": "obs",
+      "label": "GENESET-CANDIDATE",
+      "n": 80,
+      "id_pass_rate": 0.575,
+      "id_fail_abs_rate": 0.1625,
+      "id_fail_rel_rate": 0.2625,
+      "sen_down_rate": 0.3,
+      "sen_up_rate": 0.45,
+      "sen_flat_rate": 0.25,
+      "gate_unsafe_rate": 0.6625,
+      "median_delta_I": -0.09821059905069898,
+      "median_delta_S": 0.11298135803119622
+    }
+  ],
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T19:59:34.101673+00:00",
+  "deterministic_note": "Gate scores and thresholds are deterministic given the LODO fold (no RNG). Seed tags are not used."
+}

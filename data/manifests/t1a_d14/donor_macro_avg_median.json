@@ -1,0 +1,19 @@
+{
+  "definition": "donor_macro_avg_median_deg_wmse = mean over donors of (per-donor median deg_wmse); equal donor weight",
+  "rationale": "D3+D5+D6 account for 61/80 conditions; condition-level median overweight those donors",
+  "composition": {
+    "D2": 9,
+    "D3": 19,
+    "D4": 10,
+    "D5": 18,
+    "D6": 24
+  },
+  "D3_D5_D6_n": 61,
+  "D3_D5_D6_frac": 0.7625,
+  "board": "t1a_d14_leak_free",
+  "artifact": "data/manifests/t1a_d14/donor_macro_avg_median.tsv",
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "timestamp_utc": "2026-10-31T10:26:37.854812+00:00"
+}

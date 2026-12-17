@@ -1,0 +1,44 @@
+{
+  "n_files": 3,
+  "n_genes_intersection": 35719,
+  "n_samples_total": 214,
+  "donors_by_arm": {
+    "MPTR|O1": 28,
+    "MPTR|O2": 30,
+    "MPTR|O3": 32,
+    "Sendai|N2": 21,
+    "Sendai|N3": 21,
+    "Sendai|O1": 21,
+    "Sendai|O2": 21,
+    "Sendai|Y1": 19,
+    "Sendai|Y2": 21
+  },
+  "pc_var_frac_top5": [
+    0.9652222990989685,
+    0.019197288900613785,
+    0.0037419707514345646,
+    0.0022783942986279726,
+    0.001149251707829535
+  ],
+  "pc1_mean_by_arm": {
+    "Sendai": -0.04914450645446777,
+    "MPTR": 0.06771021336317062
+  },
+  "sendai_cd13_shared_ge3": [
+    "d11_CD13",
+    "d13_CD13",
+    "d15_CD13",
+    "d21_CD13",
+    "d29_CD13",
+    "d7_CD13",
+    "d9_CD13"
+  ],
+  "n_mptr_donors": 3,
+  "n_sendai_donors": 6,
+  "eta2_PC1_arm": 0.7121031922104569,
+  "eta2_PC1_donor": 0.4106224366655397,
+  "eta2_PC1_donor_Sendai": 0.046301874585350324,
+  "eta2_PC1_donor_MPTR": 0.006635427527873793,
+  "PC1_arm_R2": 0.7121032023288913,
+  "conclusion": "exploratory_demote"
+}

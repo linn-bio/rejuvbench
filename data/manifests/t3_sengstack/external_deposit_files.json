@@ -1,0 +1,45 @@
+{
+  "created": "2026-10-31T04:37:31+04:00",
+  "note": "Inventory of local data/external/ deposits (Sengstack figshare CC BY). Raw files are gitignored; reproduce via download_url + sha256. Human T3 board uses only exp3_merged_not_normalized.h5ad; mouse files recorded for completeness.",
+  "files": [
+    {
+      "path": "data/external/sengstack/exp3_merged_not_normalized.h5ad",
+      "filename": "exp3_merged_not_normalized.h5ad",
+      "bytes": 1426871504,
+      "sha256": "be24500e4f0821885b75e54d12cc57b1e3a3881ae97cc6ff10fb99a0190ceb07",
+      "figshare_article_doi": "10.6084/m9.figshare.30898748",
+      "figshare_article_url": "https://doi.org/10.6084/m9.figshare.30898748",
+      "figshare_file_id": 60428597,
+      "download_url": "https://ndownloader.figshare.com/files/60428597",
+      "license": "CC BY 4.0",
+      "role": "T3 human Perturb-seq board (Sengstack); gitignored; scripts/download_sengstack_t3.py",
+      "git": "NOT committed; see .gitignore data/external/"
+    },
+    {
+      "path": "data/external/sengstack/mouse_rnaseq_sample_name.csv",
+      "filename": "mouse_rnaseq_sample_name.csv",
+      "bytes": 233,
+      "sha256": "6e08090de65ff7870e22f2455fe88501ba6af2fb674e38762f5b3e9371696f7d",
+      "figshare_article_doi": "10.6084/m9.figshare.30899018",
+      "figshare_article_url": "https://doi.org/10.6084/m9.figshare.30899018",
+      "figshare_file_id": 60428894,
+      "download_url": "https://ndownloader.figshare.com/files/60428894",
+      "license": "CC BY 4.0",
+      "role": "Sengstack mouse liver RNAseq sample labels; not used in T3 human board; gitignored",
+      "git": "NOT committed; see .gitignore data/external/"
+    },
+    {
+      "path": "data/external/sengstack/mouse_liver_raw_count_figshare.csv",
+      "filename": "mouse_liver_raw_count_figshare.csv",
+      "bytes": 1669439,
+      "sha256": "4a080a43374f96bc3c2c151ee2ad2b92f7825312be433a111cbc3756da3bc114",
+      "figshare_article_doi": "10.6084/m9.figshare.30899018",
+      "figshare_article_url": "https://doi.org/10.6084/m9.figshare.30899018",
+      "figshare_file_id": 60428897,
+      "download_url": "https://ndownloader.figshare.com/files/60428897",
+      "license": "CC BY 4.0",
+      "role": "Sengstack mouse liver raw counts; not used in T3 human board; gitignored",
+      "git": "NOT committed; see .gitignore data/external/"
+    }
+  ]
+}

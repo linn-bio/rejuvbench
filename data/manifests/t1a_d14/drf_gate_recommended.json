@@ -1,0 +1,15 @@
+{
+  "primary_tau_DRF": 0.5,
+  "primary_phi_DRF": 0.9,
+  "primary_note": "Pre-registered formal gate (frozen before D14 leak-free board). Under leak-free DEG-WMSE, NO method passes.",
+  "posthoc_exploratory_tau": 0.2,
+  "posthoc_exploratory_phi": 0.6,
+  "posthoc_note": "D14.8 chose the strictest (\u03c4,\u03c6) that fails control and passes additive+ridge AFTER seeing the leak-free board \u2014 post-hoc threshold fishing. D15 demotes to exploratory sensitivity only; must not be used for pass/fail or ranking claims.",
+  "additive_median_drf": 0.217415920045642,
+  "additive_frac_pos": 0.65,
+  "ridge_median_drf": 0.2335346367457865,
+  "ridge_frac_pos": 0.6125,
+  "control_median_drf": -0.4442732994153366,
+  "control_frac_pos": 0.35,
+  "n_methods_pass_primary_0.50_0.90": 0
+}

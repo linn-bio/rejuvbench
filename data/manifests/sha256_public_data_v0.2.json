@@ -1,0 +1,71 @@
+{
+  "created": "2026-10-31T02:10:00+08:00",
+  "note": "Public data only; large GEO gz gitignored. Stats P0 fix rewrote t1a_inference_bundle.json.",
+  "files": [
+    {
+      "path": "data/geo/GSE325735_sample_meta.tsv",
+      "sha256": "516d12503605aba9d61bbe7ac3df4a84880653b6c289b748f2c05360001d2886",
+      "bytes": 135359
+    },
+    {
+      "path": "data/manifests/oskm_condition_map_v0.1.tsv",
+      "sha256": "cf4ba385b41f8d439e6d4e152e20f0894bce8a4243f0e4b9c02129cdfce42cee",
+      "bytes": 4436
+    },
+    {
+      "path": "data/manifests/b5_calibration_summary_seed0.json",
+      "sha256": "ddc6177503602af2c7f940cbf80ce6e7ecd217c33dada30f2b6d43187721bbb1",
+      "bytes": 692
+    },
+    {
+      "path": "data/manifests/t1a_summary_seed0.json",
+      "sha256": "9c7cb93bb4fd5755fca92f4853cc863ff9e2050dd017e931cc05eac0c3cc3ce0",
+      "bytes": 1961
+    },
+    {
+      "path": "data/manifests/t1a_inference_bundle.json",
+      "sha256": "768d24b7bfe9e12efd40fcb938e6e98b146ea0828dd9633379c90a869f87c894",
+      "bytes": 26092
+    },
+    {
+      "path": "data/manifests/t1a_per_condition_seed0.tsv",
+      "sha256": "b9b9a4bd379c823ec0a9e3cd570ade065378a149b0ebbcb4432148ef3bbf79cf",
+      "bytes": 36189
+    },
+    {
+      "path": "data/manifests/t1a_lodo_folds_seed0.tsv",
+      "sha256": "084cd9dc0e56b464f28187b9542a239f272cbd9b3459ff8d90e7f9fa3f6c8d0c",
+      "bytes": 728
+    },
+    {
+      "path": "data/manifests/gill_donor_sex.tsv",
+      "sha256": "d63ea116db1ddf3d52792bfad42a714668465d043c8e49ef03d1c0e9f26d767f",
+      "bytes": 413
+    },
+    {
+      "path": "data/manifests/gill_log2rpm.sha256",
+      "sha256": "07d8a2140f50a6ffd9c854e5dc6ebd91934a5aca826252221c559990460a82da",
+      "bytes": 490
+    },
+    {
+      "path": "data/manifests/sha256_public_data_v0.1.json",
+      "sha256": "a622a2d3c6c693cdd036d86b2791b764d2430f719d88a0ab07dfaebb2e0221f6",
+      "bytes": 1452
+    },
+    {
+      "path": "data/geo/gill/GSE165176_Log2_RPM_Sendai_reprogramming.txt.gz (gitignored GEO download)",
+      "sha256": "12833051ccd2a7c94ead90896758ff0587aa78987071ab0cad475d2478b6450a",
+      "bytes": 8337920
+    },
+    {
+      "path": "data/geo/gill/GSE165177_Log2_RPM_Transient_reprogramming.txt.gz (gitignored GEO download)",
+      "sha256": "e6f055a491900a8f8563a339d1f18d99a92690af53d8ff44d7cc9a164b66209c",
+      "bytes": 3341131
+    },
+    {
+      "path": "data/geo/gill/GSE165177_Log2_RPM_Transient_reprogramming_part2_170621.txt.gz (gitignored GEO download)",
+      "sha256": "fca65676b19599491e139c583971a88f6bf2d177592d49558e57689e18e067e8",
+      "bytes": 12711125
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "both_models_monotone_rising_with_shrinkage": false,
+  "results_wording": "FALLBACK: demote ID gate to diagnostic \u2014 threshold not cleanly decoupled from shrinkage",
+  "per_model": {
+    "additive": {
+      "pass_rates_lambda_1_0.5_0": [
+        0.6625,
+        0.5125,
+        0.55
+      ],
+      "monotone_rising_with_shrinkage": false
+    },
+    "ridge_delta": {
+      "pass_rates_lambda_1_0.5_0": [
+        0.6625,
+        0.5375,
+        0.55
+      ],
+      "monotone_rising_with_shrinkage": false
+    }
+  }
+}

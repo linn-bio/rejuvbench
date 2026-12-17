@@ -1,0 +1,10 @@
+method	median_wmse	mean_wmse	n	alpha_policy	alpha_mode	kind	median_wmse_sd_across_seeds	n_seeds
+mean	1.360924434418381	1.5002021729999833	80	n/a		baseline		
+additive	0.28673982039342083	0.41042591011017243	80	n/a		baseline		
+ridge_delta	0.2894452126048267	0.4566164306491876	80	nested_LODO_CV_train_donors	10.0	baseline		
+embed_gene2vec	0.2911652648020454	0.5142806334887433	80	nested_LODO_CV_train_donors	100.0	embed		
+embed_geneformer_v1	0.291161263351386	0.5116577123001929	80	nested_LODO_CV_train_donors	100.0	embed		
+shuffle_gene2vec	0.3036366927910885	0.524900661651561	80	nested_LODO_CV_train_donors	10.0	ablation		
+shuffle_geneformer_v1	0.3032840210104448	0.528029464261136	80	nested_LODO_CV_train_donors	10.0	ablation		
+random_gene2vec	0.3109630722318749	0.524522646249126	80	nested_LODO_CV_own_embedding		ablation	0.001246824803809207	5.0
+random_geneformer_v1	0.3132762617128103	0.5263151479132739	80	nested_LODO_CV_own_embedding		ablation	0.0007486773378355683	5.0

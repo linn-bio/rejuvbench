@@ -1,0 +1,8 @@
+donor	n_samples	call	calls	median_XIST_log2rpm	median_Ysum_log2rpm
+N2	21	M	{'M': 18, 'ambiguous': 3}	1.7296	43.9457
+N3	21	M	{'M': 19, 'ambiguous': 2}	1.0944	44.1408
+O1	49	F	{'F': 43, 'ambiguous': 6}	7.5505	-23.9285
+O2	51	F	{'F': 48, 'ambiguous': 2, 'M': 1}	7.4204	-24.0121
+O3	32	F	{'F': 32}	7.2903	-25.5589
+Y1	19	F	{'F': 14, 'ambiguous': 5}	10.202	10.0093
+Y2	21	F	{'F': 19, 'M': 1, 'ambiguous': 1}	10.0835	7.7641

@@ -1,0 +1,179 @@
+{
+  "rule": "S1 excludes Fleischer-overlap donor cluster D2 from T1a *test* reporting; train folds unchanged in underlying LODO artifacts (re-aggregation only).",
+  "fleischer_overlap_t1a_donors": [
+    "D2"
+  ],
+  "note": "Stratification on existing LODO predictions; not a retrain. Upper bound on atlas-leakage benefit, not proof of memorization.",
+  "expression_wmse_delta_S0_S1": [
+    {
+      "model": "mean",
+      "S0_median": 1.360924434418381,
+      "S1_median": 1.4165385830287125,
+      "delta_S0_minus_S1": -0.055614148610331426,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "control",
+      "S0_median": 1.587512919714614,
+      "S1_median": 1.6570179072499105,
+      "delta_S0_minus_S1": -0.06950498753529644,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "additive",
+      "S0_median": 0.28673982039342083,
+      "S1_median": 0.2686099559926181,
+      "delta_S0_minus_S1": 0.01812986440080272,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "ridge_delta",
+      "S0_median": 0.276366118700396,
+      "S1_median": 0.2685526834883284,
+      "delta_S0_minus_S1": 0.007813435212067621,
+      "S0_n": 80,
+      "S1_n": 71
+    }
+  ],
+  "pasta_abs_err_delta_S0_S1": [
+    {
+      "model": "mean",
+      "S0_median": 17.322649858745407,
+      "S1_median": 20.3332208034927,
+      "delta_S0_minus_S1": -3.0105709447472933,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "control",
+      "S0_median": 21.48451573406344,
+      "S1_median": 22.02464454311562,
+      "delta_S0_minus_S1": -0.540128809052181,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "additive",
+      "S0_median": 12.442908051114804,
+      "S1_median": 11.406097510569186,
+      "delta_S0_minus_S1": 1.036810540545618,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "ridge_delta",
+      "S0_median": 11.878335278903137,
+      "S1_median": 9.81241956669541,
+      "delta_S0_minus_S1": 2.065915712207726,
+      "S0_n": 80,
+      "S1_n": 71
+    }
+  ],
+  "embed_wmse_delta_S0_S1": [
+    {
+      "model": "mean",
+      "S0_median": 1.360924434418381,
+      "S1_median": 1.4165385830287125,
+      "delta_S0_minus_S1": -0.055614148610331426,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "additive",
+      "S0_median": 0.28673982039342083,
+      "S1_median": 0.2686099559926181,
+      "delta_S0_minus_S1": 0.01812986440080272,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "ridge_delta",
+      "S0_median": 0.276366118700396,
+      "S1_median": 0.2685526834883285,
+      "delta_S0_minus_S1": 0.00781343521206751,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "embed_gene2vec",
+      "S0_median": 0.29410185024119667,
+      "S1_median": 0.2856557582517808,
+      "delta_S0_minus_S1": 0.008446091989415871,
+      "S0_n": 80,
+      "S1_n": 71
+    },
+    {
+      "model": "embed_geneformer_v1",
+      "S0_median": 0.291166321928499,
+      "S1_median": 0.2869906662802409,
+      "delta_S0_minus_S1": 0.004175655648258114,
+      "S0_n": 80,
+      "S1_n": 71
+    }
+  ],
+  "id_pass_S0_S1": [
+    {
+      "stratum": "S0_full",
+      "model": "obs",
+      "n_conditions": 80,
+      "id_pass_rate": 0.575
+    },
+    {
+      "stratum": "S0_full",
+      "model": "mean",
+      "n_conditions": 80,
+      "id_pass_rate": 0.55
+    },
+    {
+      "stratum": "S0_full",
+      "model": "control",
+      "n_conditions": 80,
+      "id_pass_rate": 0.7625
+    },
+    {
+      "stratum": "S0_full",
+      "model": "additive",
+      "n_conditions": 80,
+      "id_pass_rate": 0.6625
+    },
+    {
+      "stratum": "S0_full",
+      "model": "ridge_delta",
+      "n_conditions": 80,
+      "id_pass_rate": 0.6625
+    },
+    {
+      "stratum": "S1_excl_Fleischer_overlap_D2_test",
+      "model": "obs",
+      "n_conditions": 71,
+      "id_pass_rate": 0.5352112676056338
+    },
+    {
+      "stratum": "S1_excl_Fleischer_overlap_D2_test",
+      "model": "mean",
+      "n_conditions": 71,
+      "id_pass_rate": 0.5633802816901409
+    },
+    {
+      "stratum": "S1_excl_Fleischer_overlap_D2_test",
+      "model": "control",
+      "n_conditions": 71,
+      "id_pass_rate": 0.8591549295774648
+    },
+    {
+      "stratum": "S1_excl_Fleischer_overlap_D2_test",
+      "model": "additive",
+      "n_conditions": 71,
+      "id_pass_rate": 0.647887323943662
+    },
+    {
+      "stratum": "S1_excl_Fleischer_overlap_D2_test",
+      "model": "ridge_delta",
+      "n_conditions": 71,
+      "id_pass_rate": 0.647887323943662
+    }
+  ]
+}

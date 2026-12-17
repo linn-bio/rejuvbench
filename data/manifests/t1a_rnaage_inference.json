@@ -1,0 +1,571 @@
+{
+  "rnaage_pin": {
+    "tool": "RNAAgeCalc",
+    "tissue": "skin",
+    "signature": "DESeq2",
+    "n_genes": 659,
+    "pin_dir": "/workspace/virtual-cell-aging/third_party/rnaagecalc_pin",
+    "upstream": {
+      "tool": "RNAAgeCalc",
+      "version": "1.14.0",
+      "bioconductor_release": "3.18",
+      "git_commit": "da4cd15",
+      "license": "GPL-2",
+      "tissue": "skin",
+      "signature": "DESeq2",
+      "stype": "all",
+      "n_features_including_intercept": 660,
+      "sha256_coefs": "f14729723c6a2ee7ee51d4535e9945335b2099b93f5bea0a8ddfbe2456a31ff1",
+      "scoring": "RNAAge = intercept + sum_g coef_g * log2(expr_g + 1); expr = CPM used as FPKM proxy (gene-length table not pinned; documented sensitivity approximation)",
+      "source_url": "https://bioconductor.org/packages/3.18/bioc/html/RNAAgeCalc.html",
+      "citation": "Ren X, Kuan PF. PLoS One. 2020;15(8):e0237006. doi:10.1371/journal.pone.0237006",
+      "redistribution_note": "Coefficient table extracted from RNAAgeCalc sysdata for internal evaluation pin; do not treat as a Linn-authored clock. Prefer Bioconductor install for full package; GPL-2 obligations apply if redistributing combined work."
+    }
+  },
+  "donor_level": {
+    "additive": {
+      "metric": "median_abs_err(model) - median_abs_err(mean) per donor",
+      "exact_signflip": {
+        "n_donors": 5,
+        "n_patterns": 32,
+        "obs_mean_diff": -0.24798784722723893,
+        "obs": -0.24798784722723893,
+        "statistic": "mean",
+        "p_two_sided": 1.0,
+        "p_one_sided": 0.5,
+        "floor_two_sided": 0.0625,
+        "floor_one_sided": 0.03125,
+        "method": "exact_donor_signflip",
+        "note": "Pseudo-replication warning: do NOT sign-flip condition rows. Only donor aggregates are flipped.",
+        "cols": [
+          "abs_err_additive",
+          "abs_err_mean"
+        ],
+        "donor_diffs": [
+          {
+            "donor": "D2",
+            "n_conditions": 9,
+            "agg_a": 12.948337881429424,
+            "agg_b": 12.172099192458973,
+            "diff": 0.7762386889704516
+          },
+          {
+            "donor": "D3",
+            "n_conditions": 19,
+            "agg_a": 13.19711657557633,
+            "agg_b": 32.214509676392424,
+            "diff": -19.017393100816093
+          },
+          {
+            "donor": "D4",
+            "n_conditions": 10,
+            "agg_a": 17.160185291548324,
+            "agg_b": 7.870084438018871,
+            "diff": 9.290100853529452
+          },
+          {
+            "donor": "D5",
+            "n_conditions": 18,
+            "agg_a": 11.064248779926587,
+            "agg_b": 7.7011884911797,
+            "diff": 3.363060288746887
+          },
+          {
+            "donor": "D6",
+            "n_conditions": 24,
+            "agg_a": 14.27792717722933,
+            "agg_b": 9.929873143796222,
+            "diff": 4.348054033433108
+          }
+        ]
+      },
+      "effect_ci_per_seed": [
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "median_diff": 3.363060288746887,
+          "donor_diffs": [
+            0.7762386889704516,
+            -19.017393100816093,
+            9.290100853529452,
+            3.363060288746887,
+            4.348054033433108
+          ],
+          "ci_mean_low": -9.868212996053657,
+          "ci_mean_high": 6.598919056598383,
+          "ci_median_low": -19.017393100816093,
+          "ci_median_high": 9.290100853529452,
+          "n_boot": 2000,
+          "seed": 0,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "median_diff": 3.363060288746887,
+          "donor_diffs": [
+            0.7762386889704516,
+            -19.017393100816093,
+            9.290100853529452,
+            3.363060288746887,
+            4.348054033433108
+          ],
+          "ci_mean_low": -9.868212996053657,
+          "ci_mean_high": 6.598919056598383,
+          "ci_median_low": -19.017393100816093,
+          "ci_median_high": 9.290100853529452,
+          "n_boot": 2000,
+          "seed": 1,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "median_diff": 3.363060288746887,
+          "donor_diffs": [
+            0.7762386889704516,
+            -19.017393100816093,
+            9.290100853529452,
+            3.363060288746887,
+            4.348054033433108
+          ],
+          "ci_mean_low": -10.385577316008945,
+          "ci_mean_high": 6.598919056598383,
+          "ci_median_low": -19.017393100816093,
+          "ci_median_high": 9.290100853529452,
+          "n_boot": 2000,
+          "seed": 2,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "median_diff": 3.363060288746887,
+          "donor_diffs": [
+            0.7762386889704516,
+            -19.017393100816093,
+            9.290100853529452,
+            3.363060288746887,
+            4.348054033433108
+          ],
+          "ci_mean_low": -10.385577316008945,
+          "ci_mean_high": 6.401920307661139,
+          "ci_median_low": -19.017393100816093,
+          "ci_median_high": 9.290100853529452,
+          "n_boot": 2000,
+          "seed": 3,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "median_diff": 3.363060288746887,
+          "donor_diffs": [
+            0.7762386889704516,
+            -19.017393100816093,
+            9.290100853529452,
+            3.363060288746887,
+            4.348054033433108
+          ],
+          "ci_mean_low": -9.868212996053657,
+          "ci_mean_high": 6.401920307661139,
+          "ci_median_low": -19.017393100816093,
+          "ci_median_high": 9.290100853529452,
+          "n_boot": 2000,
+          "seed": 4,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        }
+      ],
+      "wild_cluster_bootstrap_per_seed": [
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "ci_low": -7.694914953461412,
+          "ci_high": 7.2514200038963095,
+          "p_two_sided_wcb": 0.9689,
+          "n_boot": 9999,
+          "seed": 0,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "ci_low": -7.8364105676085725,
+          "ci_high": 7.199776452812083,
+          "p_two_sided_wcb": 0.9691,
+          "n_boot": 9999,
+          "seed": 1,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "ci_low": -7.829841505163266,
+          "ci_high": 7.279749392510428,
+          "p_two_sided_wcb": 0.9724,
+          "n_boot": 9999,
+          "seed": 2,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "ci_low": -7.629823199332699,
+          "ci_high": 7.340434873154094,
+          "p_two_sided_wcb": 0.9672,
+          "n_boot": 9999,
+          "seed": 3,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -0.24798784722723893,
+          "ci_low": -7.793406675576096,
+          "ci_high": 7.251295831064492,
+          "p_two_sided_wcb": 0.9747,
+          "n_boot": 9999,
+          "seed": 4,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        }
+      ],
+      "point": {
+        "mean_donor_diff": -0.24798784722723893,
+        "median_donor_diff": 3.363060288746887,
+        "per_donor": [
+          {
+            "donor": "D2",
+            "n_conditions": 9,
+            "agg_a": 12.948337881429424,
+            "agg_b": 12.172099192458973,
+            "diff": 0.7762386889704516
+          },
+          {
+            "donor": "D3",
+            "n_conditions": 19,
+            "agg_a": 13.19711657557633,
+            "agg_b": 32.214509676392424,
+            "diff": -19.017393100816093
+          },
+          {
+            "donor": "D4",
+            "n_conditions": 10,
+            "agg_a": 17.160185291548324,
+            "agg_b": 7.870084438018871,
+            "diff": 9.290100853529452
+          },
+          {
+            "donor": "D5",
+            "n_conditions": 18,
+            "agg_a": 11.064248779926587,
+            "agg_b": 7.7011884911797,
+            "diff": 3.363060288746887
+          },
+          {
+            "donor": "D6",
+            "n_conditions": 24,
+            "agg_a": 14.27792717722933,
+            "agg_b": 9.929873143796222,
+            "diff": 4.348054033433108
+          }
+        ]
+      }
+    },
+    "ridge_delta": {
+      "metric": "median_abs_err(model) - median_abs_err(mean) per donor",
+      "exact_signflip": {
+        "n_donors": 5,
+        "n_patterns": 32,
+        "obs_mean_diff": -1.2356050972577393,
+        "obs": -1.2356050972577393,
+        "statistic": "mean",
+        "p_two_sided": 0.9375,
+        "p_one_sided": 0.46875,
+        "floor_two_sided": 0.0625,
+        "floor_one_sided": 0.03125,
+        "method": "exact_donor_signflip",
+        "note": "Pseudo-replication warning: do NOT sign-flip condition rows. Only donor aggregates are flipped.",
+        "cols": [
+          "abs_err_ridge_delta",
+          "abs_err_mean"
+        ],
+        "donor_diffs": [
+          {
+            "donor": "D2",
+            "n_conditions": 9,
+            "agg_a": 11.976056053742326,
+            "agg_b": 12.172099192458973,
+            "diff": -0.19604313871664658
+          },
+          {
+            "donor": "D3",
+            "n_conditions": 19,
+            "agg_a": 11.915039663885409,
+            "agg_b": 32.214509676392424,
+            "diff": -20.299470012507015
+          },
+          {
+            "donor": "D4",
+            "n_conditions": 10,
+            "agg_a": 14.86432318564389,
+            "agg_b": 7.870084438018871,
+            "diff": 6.994238747625019
+          },
+          {
+            "donor": "D5",
+            "n_conditions": 18,
+            "agg_a": 10.467738846754266,
+            "agg_b": 7.7011884911797,
+            "diff": 2.766550355574566
+          },
+          {
+            "donor": "D6",
+            "n_conditions": 24,
+            "agg_a": 14.486571705531603,
+            "agg_b": 9.929873143796222,
+            "diff": 4.556698561735381
+          }
+        ]
+      },
+      "effect_ci_per_seed": [
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "median_diff": 2.766550355574566,
+          "donor_diffs": [
+            -0.19604313871664658,
+            -20.299470012507015,
+            6.994238747625019,
+            2.766550355574566,
+            4.556698561735381
+          ],
+          "ci_mean_low": -10.820042885722534,
+          "ci_mean_high": 5.173684994859073,
+          "ci_median_low": -20.299470012507015,
+          "ci_median_high": 6.994238747625019,
+          "n_boot": 2000,
+          "seed": 0,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "median_diff": 2.766550355574566,
+          "donor_diffs": [
+            -0.19604313871664658,
+            -20.299470012507015,
+            6.994238747625019,
+            2.766550355574566,
+            4.556698561735381
+          ],
+          "ci_mean_low": -10.820042885722534,
+          "ci_mean_high": 5.173684994859073,
+          "ci_median_low": -20.299470012507015,
+          "ci_median_high": 6.994238747625019,
+          "n_boot": 2000,
+          "seed": 1,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "median_diff": 2.766550355574566,
+          "donor_diffs": [
+            -0.19604313871664658,
+            -20.299470012507015,
+            6.994238747625019,
+            2.766550355574566,
+            4.556698561735381
+          ],
+          "ci_mean_low": -11.307550922900463,
+          "ci_mean_high": 5.173684994859073,
+          "ci_median_low": -20.299470012507015,
+          "ci_median_high": 6.994238747625019,
+          "n_boot": 2000,
+          "seed": 2,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "median_diff": 2.766550355574566,
+          "donor_diffs": [
+            -0.19604313871664658,
+            -20.299470012507015,
+            6.994238747625019,
+            2.766550355574566,
+            4.556698561735381
+          ],
+          "ci_mean_low": -11.307550922900463,
+          "ci_mean_high": 5.173684994859073,
+          "ci_median_low": -20.299470012507015,
+          "ci_median_high": 6.994238747625019,
+          "n_boot": 2000,
+          "seed": 3,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "median_diff": 2.766550355574566,
+          "donor_diffs": [
+            -0.19604313871664658,
+            -20.299470012507015,
+            6.994238747625019,
+            2.766550355574566,
+            4.556698561735381
+          ],
+          "ci_mean_low": -10.820042885722534,
+          "ci_mean_high": 5.173684994859073,
+          "ci_median_low": -20.299470012507015,
+          "ci_median_high": 6.994238747625019,
+          "n_boot": 2000,
+          "seed": 4,
+          "alpha": 0.05,
+          "method": "donor_resample_percentile_ci",
+          "note": "With G=5, donor-resample CIs are wide and discrete; report alongside exact sign-flip floors."
+        }
+      ],
+      "wild_cluster_bootstrap_per_seed": [
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "ci_low": -8.768766327684574,
+          "ci_high": 6.349226060359179,
+          "p_two_sided_wcb": 0.9084,
+          "n_boot": 9999,
+          "seed": 0,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "ci_low": -8.91643596707213,
+          "ci_high": 6.323000297542133,
+          "p_two_sided_wcb": 0.9118,
+          "n_boot": 9999,
+          "seed": 1,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "ci_low": -8.902062718503757,
+          "ci_high": 6.410047631880059,
+          "p_two_sided_wcb": 0.9164,
+          "n_boot": 9999,
+          "seed": 2,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "ci_low": -8.701854386357743,
+          "ci_high": 6.444984722805731,
+          "p_two_sided_wcb": 0.914,
+          "n_boot": 9999,
+          "seed": 3,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        },
+        {
+          "n_donors": 5,
+          "mean_diff": -1.2356050972577393,
+          "ci_low": -8.90853518735498,
+          "ci_high": 6.3551970326826,
+          "p_two_sided_wcb": 0.9161,
+          "n_boot": 9999,
+          "seed": 4,
+          "alpha": 0.05,
+          "weights": "Webb_6point",
+          "method": "wild_cluster_bootstrap_webb",
+          "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+        }
+      ],
+      "point": {
+        "mean_donor_diff": -1.2356050972577393,
+        "median_donor_diff": 2.766550355574566,
+        "per_donor": [
+          {
+            "donor": "D2",
+            "n_conditions": 9,
+            "agg_a": 11.976056053742326,
+            "agg_b": 12.172099192458973,
+            "diff": -0.19604313871664658
+          },
+          {
+            "donor": "D3",
+            "n_conditions": 19,
+            "agg_a": 11.915039663885409,
+            "agg_b": 32.214509676392424,
+            "diff": -20.299470012507015
+          },
+          {
+            "donor": "D4",
+            "n_conditions": 10,
+            "agg_a": 14.86432318564389,
+            "agg_b": 7.870084438018871,
+            "diff": 6.994238747625019
+          },
+          {
+            "donor": "D5",
+            "n_conditions": 18,
+            "agg_a": 10.467738846754266,
+            "agg_b": 7.7011884911797,
+            "diff": 2.766550355574566
+          },
+          {
+            "donor": "D6",
+            "n_conditions": 24,
+            "agg_a": 14.486571705531603,
+            "agg_b": 9.929873143796222,
+            "diff": 4.556698561735381
+          }
+        ]
+      }
+    }
+  }
+}

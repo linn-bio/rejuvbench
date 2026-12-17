@@ -1,0 +1,7 @@
+method	median_wmse	mean_wmse	median_drf_vs_mean	n	gene_policy	deg_policy	alpha_policy	rank_by_median_wmse
+additive	0.2019691253445925	0.23801353528939231	0.217415920045642	80	per_fold_train_HVG_top5000	train_genotype_means_only	n/a	1
+mean	0.2448884434163277	0.2879578297901043		80	per_fold_train_HVG_top5000	train_genotype_means_only	n/a	2
+ridge_delta	0.287077181638911	0.607588677995835	-0.34786676311497666	80	per_fold_train_HVG_top5000	train_genotype_means_only	nested_LODO_CV_train_donors	3
+embed_gene2vec	0.32779670104894737	0.9034282056809497	-0.45132494238718546	80	per_fold_train_HVG_top5000	train_genotype_means_only	nested_LODO_CV_train_donors	4
+embed_geneformer_v1	0.33038942828148465	0.8951578530524552	-0.4591817733967827	80	per_fold_train_HVG_top5000	train_genotype_means_only	nested_LODO_CV_train_donors	5
+control	0.45552725794878235	1.151911276488702	-0.6347337059008433	80	per_fold_train_HVG_top5000	train_genotype_means_only	n/a	6

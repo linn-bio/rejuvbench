@@ -1,0 +1,68 @@
+{
+  "files": [
+    "GSE165176_Log2_RPM_Sendai_reprogramming.txt.gz",
+    "GSE165177_Log2_RPM_Transient_reprogramming.txt.gz",
+    "GSE165177_Log2_RPM_Transient_reprogramming_part2_170621.txt.gz"
+  ],
+  "n_samples": 214,
+  "donors": [
+    {
+      "donor": "N2",
+      "n_samples": 21,
+      "call": "M",
+      "calls": "{'M': 18, 'ambiguous': 3}",
+      "median_XIST_log2rpm": 1.7296,
+      "median_Ysum_log2rpm": 43.9457
+    },
+    {
+      "donor": "N3",
+      "n_samples": 21,
+      "call": "M",
+      "calls": "{'M': 19, 'ambiguous': 2}",
+      "median_XIST_log2rpm": 1.0944,
+      "median_Ysum_log2rpm": 44.1408
+    },
+    {
+      "donor": "O1",
+      "n_samples": 49,
+      "call": "F",
+      "calls": "{'F': 43, 'ambiguous': 6}",
+      "median_XIST_log2rpm": 7.5505,
+      "median_Ysum_log2rpm": -23.9285
+    },
+    {
+      "donor": "O2",
+      "n_samples": 51,
+      "call": "F",
+      "calls": "{'F': 48, 'ambiguous': 2, 'M': 1}",
+      "median_XIST_log2rpm": 7.4204,
+      "median_Ysum_log2rpm": -24.0121
+    },
+    {
+      "donor": "O3",
+      "n_samples": 32,
+      "call": "F",
+      "calls": "{'F': 32}",
+      "median_XIST_log2rpm": 7.2903,
+      "median_Ysum_log2rpm": -25.5589
+    },
+    {
+      "donor": "Y1",
+      "n_samples": 19,
+      "call": "F",
+      "calls": "{'F': 14, 'ambiguous': 5}",
+      "median_XIST_log2rpm": 10.202,
+      "median_Ysum_log2rpm": 10.0093
+    },
+    {
+      "donor": "Y2",
+      "n_samples": 21,
+      "call": "F",
+      "calls": "{'F': 19, 'M': 1, 'ambiguous': 1}",
+      "median_XIST_log2rpm": 10.0835,
+      "median_Ysum_log2rpm": 7.7641
+    }
+  ],
+  "thresholds_note": "Heuristic on Log2_RPM (not CPM); treat as provisional until matched to paper Methods.",
+  "metric": "log2_rpm_geo_supplement"
+}

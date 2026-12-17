@@ -1,0 +1,19 @@
+{
+  "n_conditions": 80,
+  "n_low_n": 76,
+  "n_genes": 5000,
+  "median_drf_mse_vs_mean": 0.8217515593538135,
+  "median_drf_wmse_vs_mean": 0.9268753909487129,
+  "median_drf_wr2_vs_mean": 0.9268753684781602,
+  "median_drf_mse_vs_ctrl": 0.8537363452949174,
+  "median_drf_wmse_vs_ctrl": 0.9275692281047356,
+  "median_mse_id": 0.03147523557260654,
+  "median_mse_mean": 0.19646904156397677,
+  "median_mse_ctrl": 0.24294733991070333,
+  "median_wmse_id": 0.03888688703525415,
+  "median_wmse_mean": 0.6004141287670196,
+  "median_wr2_id": 0.9238731656116788,
+  "median_wr2_mean": -0.059455755037074565,
+  "frac_conditions_wmse_id_beats_mean": 0.9625,
+  "frac_conditions_drf_wmse_vs_mean_gt_0": 0.9625
+}

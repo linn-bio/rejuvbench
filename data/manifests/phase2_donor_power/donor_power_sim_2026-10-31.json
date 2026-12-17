@@ -1,0 +1,165 @@
+{
+  "label": "SIMULATION",
+  "source": "data/manifests/t1a_d14/donor_signflip.json",
+  "commit": "310c9f56dac29329fe751fbe76b9dcaf25cd3831",
+  "test": "exact_donor_signflip two-sided mean statistic (stats_lodo.py); one-sided also reported",
+  "empirical_ridge_diffs": {
+    "D2": -0.0520368342585128,
+    "D3": 0.03431623543118359,
+    "D4": -0.003027832305663586,
+    "D5": -0.031296444733924456,
+    "D6": -0.1612513942446182
+  },
+  "empirical_additive_diffs": {
+    "D2": -0.03870533762669001,
+    "D3": 0.012846832625342308,
+    "D4": 0.011514922504395508,
+    "D5": -0.026124252769279738,
+    "D6": -0.17173614135316795
+  },
+  "n_better": {
+    "additive": 3,
+    "ridge": 4
+  },
+  "verified_p_two_sided": {
+    "additive": 0.25,
+    "ridge": 0.25
+  },
+  "verified_p_one_sided": {
+    "additive": 0.125,
+    "ridge": 0.125
+  },
+  "ridge_mu_sd": {
+    "mu": -0.042659254022307094,
+    "sd": 0.07378520131504324
+  },
+  "floors": [
+    {
+      "n": 5,
+      "floor_two": 0.0625,
+      "floor_one": 0.03125
+    },
+    {
+      "n": 6,
+      "floor_two": 0.03125,
+      "floor_one": 0.015625
+    },
+    {
+      "n": 8,
+      "floor_two": 0.0078125,
+      "floor_one": 0.00390625
+    },
+    {
+      "n": 10,
+      "floor_two": 0.001953125,
+      "floor_one": 0.0009765625
+    },
+    {
+      "n": 12,
+      "floor_two": 0.00048828125,
+      "floor_one": 0.000244140625
+    },
+    {
+      "n": 15,
+      "floor_two": 6.103515625e-05,
+      "floor_one": 3.0517578125e-05
+    },
+    {
+      "n": 20,
+      "floor_two": 1.9073486328125e-06,
+      "floor_one": 9.5367431640625e-07
+    }
+  ],
+  "rows": [
+    {
+      "n": 5,
+      "floor_two": 0.0625,
+      "floor_one": 0.03125,
+      "method": "exact",
+      "boot_pow_two": 0.0,
+      "boot_pow_one": 0.32166666666666666,
+      "gauss_pow_two": 0.0,
+      "gauss_pow_one": 0.19433333333333333,
+      "med_p2_boot": 0.25,
+      "n_sims": 3000
+    },
+    {
+      "n": 6,
+      "floor_two": 0.03125,
+      "floor_one": 0.015625,
+      "method": "exact",
+      "boot_pow_two": 0.25466666666666665,
+      "boot_pow_one": 0.3293333333333333,
+      "gauss_pow_two": 0.13866666666666666,
+      "gauss_pow_one": 0.31333333333333335,
+      "med_p2_boot": 0.15625,
+      "n_sims": 3000
+    },
+    {
+      "n": 8,
+      "floor_two": 0.0078125,
+      "floor_one": 0.00390625,
+      "method": "exact",
+      "boot_pow_two": 0.3616666666666667,
+      "boot_pow_one": 0.518,
+      "gauss_pow_two": 0.2813333333333333,
+      "gauss_pow_one": 0.4226666666666667,
+      "med_p2_boot": 0.0859375,
+      "n_sims": 3000
+    },
+    {
+      "n": 10,
+      "floor_two": 0.001953125,
+      "floor_one": 0.0009765625,
+      "method": "exact",
+      "boot_pow_two": 0.45066666666666666,
+      "boot_pow_one": 0.6203333333333333,
+      "gauss_pow_two": 0.361,
+      "gauss_pow_one": 0.5193333333333333,
+      "med_p2_boot": 0.0625,
+      "n_sims": 3000
+    },
+    {
+      "n": 12,
+      "floor_two": 0.00048828125,
+      "floor_one": 0.000244140625,
+      "method": "exact",
+      "boot_pow_two": 0.5406666666666666,
+      "boot_pow_one": 0.694,
+      "gauss_pow_two": 0.44066666666666665,
+      "gauss_pow_one": 0.5926666666666667,
+      "med_p2_boot": 0.04296875,
+      "n_sims": 1500
+    },
+    {
+      "n": 15,
+      "floor_two": 6.103515625e-05,
+      "floor_one": 3.0517578125e-05,
+      "method": "MC_null",
+      "boot_pow_two": 0.685,
+      "boot_pow_one": 0.82125,
+      "gauss_pow_two": 0.5825,
+      "gauss_pow_one": 0.7025,
+      "med_p2_boot": 0.02225,
+      "n_sims": 800
+    },
+    {
+      "n": 20,
+      "floor_two": 1.9073486328125e-06,
+      "floor_one": 9.5367431640625e-07,
+      "method": "MC_null",
+      "boot_pow_two": 0.84,
+      "boot_pow_one": 0.91,
+      "gauss_pow_two": 0.70875,
+      "gauss_pow_one": 0.81125,
+      "med_p2_boot": 0.0073124999999999996,
+      "n_sims": 800
+    }
+  ],
+  "notes": [
+    "Bootstrap: resample with replacement from n=5 empirical ridge donor diffs to target n (LIMITATION: only 5 unique values).",
+    "Gaussian: Normal(mu,sd) fitted to ridge diffs.",
+    "n>12 uses Monte Carlo null (B=8k-10k) instead of exact 2^n enumeration.",
+    "At n=5 floor_two=0.0625 so two-sided alpha=0.05 power is mathematically 0."
+  ]
+}

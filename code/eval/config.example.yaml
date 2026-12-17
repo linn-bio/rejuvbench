@@ -1,0 +1,23 @@
+# Example RejuvBench eval config (public data only; no LICENSE-PENDING weights)
+task: T1a
+accession: GSE325735
+organism: Homo sapiens
+counts: data/geo/GSE325735_human_raw_counts.txt.gz  # download via scripts; not in git
+meta: data/geo/GSE325735_sample_meta.tsv
+seed: 0
+gene_filter:
+  min_mean_log1p_cpm: 0.5
+  top_var: 5000
+metrics:
+  - wmse
+  - weighted_r2_delta
+  - mse
+  - drf
+baselines:
+  - mean
+  - control
+  - leave_one_replicate  # bulk stand-in for technical duplicate; low-n if n<3
+  - interpolated_duplicate
+notes: >
+  Do not download Pasta / restricted model weights without a written licence.
+  Fill Results only from real runs; keep [RESULTS PENDING] otherwise.

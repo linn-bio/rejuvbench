@@ -1,0 +1,4 @@
+metric	value
+n	80.0
+id_pass_rate_obs_lodo_tau	0.85
+id_pass_rate_ctrl_tau_on_obs	0.575

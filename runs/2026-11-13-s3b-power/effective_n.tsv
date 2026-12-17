@@ -1,0 +1,14 @@
+candidate	source_dataset	cell_lines	same_origin_cluster	same_as_existing_5	in_main_analysis	overlap_status
+D2	GSE325735	AG12587	D2	yes	yes	Confirmed same individual as GSE113957 (AG12587); sibling lines AG05192/AG09844 excluded across stages per D2 rule; AG05192B presumed same donor (unverified), conservatively excluded
+D3	GSE325735	AG12657	D3	yes	yes	No GSE113957 overlap confirmed; sibling lines AG08906 (CVCL_2C81)/AG10942 (CVCL_2D49) verified via Cellosaurus OI + Coriell (2026-11-13) and excluded per D2 rule
+D4	GSE325735	AG13369	D4	yes	yes	No GSE113957 overlap confirmed; sibling lines AG05186 (CVCL_2B26)/AG11561 (CVCL_2E08) verified via Cellosaurus OI + Coriell (2026-11-13) and excluded per D2 rule
+D5	GSE325735	AG16359	D5	yes	yes	No GSE113957 overlap confirmed; sibling line AG10883 (CVCL_2D42) verified via Cellosaurus OI + Coriell (2026-11-13) and excluded per D2 rule
+D6	GSE325735	AG06294A;AG09697	D6	yes	yes	No GSE113957 overlap confirmed; sibling lines AG06294/AG09697/AG13084 cross-referenced in Cellosaurus and merged/excluded per D2 rule
+O1	GSE165176;GSE165177			unverified	no	Potential overlap unverified (no Coriell/lot binding)
+O2	GSE165176;GSE165177			unverified	no	Potential overlap unverified (no Coriell/lot binding)
+O3	GSE165177			unverified	no	Potential overlap unverified
+Y1	GSE165176			unverified	no	Potential overlap unverified
+Y2	GSE165176			unverified	no	Potential overlap unverified
+subject1	GSE181329			unverified	no	Potential overlap unverified
+subject2	GSE181329			unverified	no	Potential overlap unverified
+subject3	GSE181329			unverified	no	Potential overlap unverified

@@ -1,0 +1,41 @@
+{
+  "created": "2026-10-31T01:50:00+08:00",
+  "note": "Public data only. Large counts/soft are gitignored; hashes pin local copies.",
+  "files": [
+    {
+      "path": "data/geo/GSE325735_sample_meta.tsv",
+      "sha256": "516d12503605aba9d61bbe7ac3df4a84880653b6c289b748f2c05360001d2886",
+      "bytes": 135359
+    },
+    {
+      "path": "data/manifests/oskm_condition_map_v0.1.tsv",
+      "sha256": "b47c3e229700d67ee65cbedfd010a9ccb8ba177920c901452396bbfabfcf169f",
+      "bytes": 3950
+    },
+    {
+      "path": "data/manifests/b5_calibration_summary_seed0.json",
+      "sha256": "ddc6177503602af2c7f940cbf80ce6e7ecd217c33dada30f2b6d43187721bbb1",
+      "bytes": 692
+    },
+    {
+      "path": "data/manifests/b5_calibration_per_condition_seed0.tsv",
+      "sha256": "fe072a7ce6504bb618995fd8a549ced40965623eaaea02263e0216e8dc62d182",
+      "bytes": 33296
+    },
+    {
+      "path": "data/manifests/b5_calibration_run_manifest_seed0.json",
+      "sha256": "c788c194620940cd15a2c9ae9d69ebca30ed3abf1348507583e52ca7497eb973",
+      "bytes": 1891
+    },
+    {
+      "path": "data/geo/GSE325735_human_raw_counts.txt.gz (GEO suppl; gitignored; download from NCBI)",
+      "sha256": "8f1d726665a18a0f92285d790014077953be1e0733c93efc92939a1c4090046d",
+      "bytes": 26007361
+    },
+    {
+      "path": "data/geo/GSE325735_family.soft",
+      "sha256": "963bc148b4f1439ed624911056ae7716168d63463ede2ad8d57f4e86c4b892d4",
+      "bytes": 2940371
+    }
+  ]
+}

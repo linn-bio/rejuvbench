@@ -1,0 +1,9 @@
+stratum	model	metric_col	n_conditions	n_donors	donors	median	mean	board
+S0_full	mean	wmse_mean	80	5	D2,D3,D4,D5,D6	1.360924434418381	1.5002021729999833	expression_wmse
+S0_full	control	wmse_control	80	5	D2,D3,D4,D5,D6	1.587512919714614	1.6736535152774323	expression_wmse
+S0_full	additive	wmse_additive	80	5	D2,D3,D4,D5,D6	0.28673982039342083	0.41042591011017243	expression_wmse
+S0_full	ridge_delta	wmse_ridge_delta	80	5	D2,D3,D4,D5,D6	0.276366118700396	0.410975323896088	expression_wmse
+S1_excl_Fleischer_overlap_D2_test	mean	wmse_mean	71	4	D3,D4,D5,D6	1.4165385830287125	1.5387468920004266	expression_wmse
+S1_excl_Fleischer_overlap_D2_test	control	wmse_control	71	4	D3,D4,D5,D6	1.6570179072499105	1.7205385439301955	expression_wmse
+S1_excl_Fleischer_overlap_D2_test	additive	wmse_additive	71	4	D3,D4,D5,D6	0.2686099559926181	0.3992608406859385	expression_wmse
+S1_excl_Fleischer_overlap_D2_test	ridge_delta	wmse_ridge_delta	71	4	D3,D4,D5,D6	0.2685526834883284	0.39997934844391236	expression_wmse

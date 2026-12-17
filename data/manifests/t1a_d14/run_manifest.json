@@ -1,0 +1,10 @@
+{
+  "task": "T1a_D14_board",
+  "n_rows": 1200,
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "pandas": "3.0.6",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "note": "D19: pandas/numpy/python recorded; board scores unchanged from D18.1 pin",
+  "timestamp_utc": "2026-10-31T10:26:45.674411+00:00"
+}

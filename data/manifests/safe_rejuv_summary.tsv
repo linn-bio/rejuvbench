@@ -1,0 +1,6 @@
+model	n	delta_age_younger_rate	id_pass_rate	sen_up_rate	safe_rejuv_rate
+obs	80	0.6	0.575	0.45	0.175
+mean	80	0.6	0.55	0.375	0.225
+control	80	0.5375	0.7625	0.2375	0.3
+additive	80	0.675	0.6625	0.3	0.2375
+ridge_delta	80	0.675	0.6625	0.3	0.2375

@@ -1,0 +1,9 @@
+stratum	model	metric_col	n_conditions	n_donors	donors	median	mean	board
+S0_full	mean	abs_err_mean	80	5	D2,D3,D4,D5,D6	17.322649858745407	21.3446263331764	pasta_abs_err
+S0_full	control	abs_err_control	80	5	D2,D3,D4,D5,D6	21.48451573406344	24.56825703501549	pasta_abs_err
+S0_full	additive	abs_err_additive	80	5	D2,D3,D4,D5,D6	12.442908051114804	15.601694774367179	pasta_abs_err
+S0_full	ridge_delta	abs_err_ridge_delta	80	5	D2,D3,D4,D5,D6	11.878335278903137	15.34817123920168	pasta_abs_err
+S1_excl_Fleischer_overlap_D2_test	mean	abs_err_mean	71	4	D3,D4,D5,D6	20.3332208034927	22.24796928281689	pasta_abs_err
+S1_excl_Fleischer_overlap_D2_test	control	abs_err_control	71	4	D3,D4,D5,D6	22.02464454311562	25.285524463701663	pasta_abs_err
+S1_excl_Fleischer_overlap_D2_test	additive	abs_err_additive	71	4	D3,D4,D5,D6	11.406097510569186	14.493445126661914	pasta_abs_err
+S1_excl_Fleischer_overlap_D2_test	ridge_delta	abs_err_ridge_delta	71	4	D3,D4,D5,D6	9.81241956669541	14.360611913279698	pasta_abs_err

@@ -1,0 +1,9 @@
+{
+  "n_conditions": 72,
+  "frac_ridge_worse_than_mean": 0.4305555555555556,
+  "median_ridge_minus_mean": -0.02089197192769955,
+  "median_deg_wmse_mean": 0.23207542928062552,
+  "median_deg_wmse_ridge": 0.20395215699326463,
+  "median_deg_wmse_additive": 0.21383399387057705,
+  "note": "Under leak-free train-only DEG weights, ridge can overfit train-donor effect sizes that do not transfer; mean is a shrunk same-genotype predictor. Positive ridge_minus_mean = ridge worse (higher WMSE)."
+}

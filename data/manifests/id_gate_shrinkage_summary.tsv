@@ -1,0 +1,7 @@
+base_model	lambda	shrinkage	n	id_pass_rate
+additive	0.0	1.0	80	0.55
+additive	0.5	0.5	80	0.5125
+additive	1.0	0.0	80	0.6625
+ridge_delta	0.0	1.0	80	0.55
+ridge_delta	0.5	0.5	80	0.5375
+ridge_delta	1.0	0.0	80	0.6625

@@ -1,0 +1,30 @@
+{
+  "donors": [
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "additive_minus_mean": {
+    "D2": -0.03870533762669001,
+    "D3": 0.012846832625342308,
+    "D4": 0.011514922504395508,
+    "D5": -0.026124252769279738,
+    "D6": -0.17173614135316795
+  },
+  "ridge_minus_mean": {
+    "D2": -0.0520368342585128,
+    "D3": 0.03431623543118359,
+    "D4": -0.003027832305663586,
+    "D5": -0.031296444733924456,
+    "D6": -0.1612513942446182
+  },
+  "signflip_p_additive": 0.25,
+  "signflip_p_ridge": 0.25,
+  "mean_donor_delta_additive": -0.042440795323879975,
+  "mean_donor_delta_ridge": -0.042659254022307094,
+  "n_donors_additive_better": 3,
+  "n_donors_ridge_better": 4,
+  "note": "Exact enumeration over 2^5 donor sign flips on per-donor median DEG-WMSE; with n=5 the smallest two-sided p is 2/32=0.0625."
+}

@@ -1,0 +1,9 @@
+run	aggregation	value_104m	value_mean	value_ridge_delta	strictly_below_mean	strictly_below_ridge_delta
+m104_formal	pooled80_median	0.25420731863154788	0.24488844341632765	0.1943679955497532	False	False
+m104_formal	fivefold_median_of_fold_medians	0.2130963700977716	0.22448235486672821	0.18614123927200024	True	False
+m104_formal	fourfold_exD2_median_of_fold_medians	0.23547254570568926	0.22718561631953352	0.20121007797937757	False	False
+m104_formal	donor_macro_avg_of_medians	0.23199793288035947	0.24454167925175957	0.20188242522945249	True	False
+m104_repro_rescored	pooled80_median	0.23612296985307413	0.24488844341632765	0.1943679955497532	True	False
+m104_repro_rescored	fivefold_median_of_fold_medians	0.20937042674413478	0.22448235486672821	0.18614123927200024	True	False
+m104_repro_rescored	fourfold_exD2_median_of_fold_medians	0.22047919792978807	0.22718561631953352	0.20121007797937757	True	False
+m104_repro_rescored	donor_macro_avg_of_medians	0.22914386568333017	0.24454167925175957	0.20188242522945249	True	False

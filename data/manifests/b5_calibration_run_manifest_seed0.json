@@ -1,0 +1,43 @@
+{
+  "accession": "GSE325735",
+  "organism_used": "Homo sapiens only (mouse samples excluded)",
+  "counts_file": "data/geo/GSE325735_human_raw_counts.txt.gz",
+  "meta_file": "data/geo/GSE325735_sample_meta.tsv",
+  "seed": 0,
+  "top_var": 5000,
+  "min_mean_log1p_cpm": 0.5,
+  "n_genes": 5000,
+  "n_conditions": 80,
+  "split": "leave-one-replicate-out when n=2; labelled low-n",
+  "metrics_refs": {
+    "DRF_interpolated_duplicate": "Miller, Mejia et al. Nat Biotechnol 2026 doi:10.1038/s41587-026-03307-w",
+    "WMSE_weighted_R2delta": "Mejia et al. arXiv:2506.22641"
+  },
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "numpy": "2.5.4",
+  "timestamp_utc": "2026-10-30T17:48:30.485237+00:00",
+  "summary": {
+    "n_conditions": 80,
+    "n_low_n": 76,
+    "n_genes": 5000,
+    "median_drf_mse_vs_mean": 0.8217515593538135,
+    "median_drf_wmse_vs_mean": 0.9268753909487129,
+    "median_drf_wr2_vs_mean": 0.9268753684781602,
+    "median_drf_mse_vs_ctrl": 0.8537363452949174,
+    "median_drf_wmse_vs_ctrl": 0.9275692281047356,
+    "median_mse_id": 0.03147523557260654,
+    "median_mse_mean": 0.19646904156397677,
+    "median_mse_ctrl": 0.24294733991070333,
+    "median_wmse_id": 0.03888688703525415,
+    "median_wmse_mean": 0.6004141287670196,
+    "median_wr2_id": 0.9238731656116788,
+    "median_wr2_mean": -0.059455755037074565,
+    "frac_conditions_wmse_id_beats_mean": 0.9625,
+    "frac_conditions_drf_wmse_vs_mean_gt_0": 0.9625
+  },
+  "note": "Bulk adaptation of Shift metrics; all conditions with n<3 footnoted low-n. No model weights downloaded.",
+  "counts_sha256": "8f1d726665a18a0f92285d790014077953be1e0733c93efc92939a1c4090046d",
+  "meta_sha256": "516d12503605aba9d61bbe7ac3df4a84880653b6c289b748f2c05360001d2886",
+  "gene_universe_sha256": "fdcc832d1ddaed1394ebe3bf37f52efbaba2fe9ef530f0a20f96fb8fbe31767e"
+}

@@ -1,0 +1,65 @@
+{
+  "n_samples": 24,
+  "coef_comparison": {
+    "coef_pin_vs_official_1.22.0_pearson_r": 1.0,
+    "coef_max_abs_diff": 0.0,
+    "n_coefs": 660,
+    "official_pkg_version": "1.22.0",
+    "pin_pkg_version_claimed": "1.14.0",
+    "note": "skin/DESeq2 coefficients identical between pin and Bioc 1.22.0"
+  },
+  "score_comparisons": [
+    {
+      "pair": "pin_CPM_vs_official_from_counts",
+      "n": 24,
+      "pearson_r": 0.9314008551233014,
+      "max_abs_diff": 32.22433282716233,
+      "mean_abs_diff": 11.573961185279154,
+      "median_abs_diff": 7.239226526572015
+    },
+    {
+      "pair": "pin_FPKM_GENCODEv44_vs_official_FPKM",
+      "n": 24,
+      "pearson_r": 0.9576605602424566,
+      "max_abs_diff": 25.167123180674267,
+      "mean_abs_diff": 20.396343118472302,
+      "median_abs_diff": 20.595705025408243
+    },
+    {
+      "pair": "pin_CPM_vs_pin_FPKM_GENCODEv44",
+      "n": 24,
+      "pearson_r": 0.9269612246529264,
+      "max_abs_diff": 38.72499235093695,
+      "mean_abs_diff": 15.854506639343613,
+      "median_abs_diff": 13.934167397847723
+    },
+    {
+      "pair": "official_counts_path_vs_official_FPKM",
+      "n": 24,
+      "pearson_r": 0.9999989356352191,
+      "max_abs_diff": 0.47754029339370163,
+      "mean_abs_diff": 0.44642032419618766,
+      "median_abs_diff": 0.44655897367649544
+    },
+    {
+      "pair": "pin_CPM_vs_official_FPKM",
+      "n": 24,
+      "pearson_r": 0.9314640417711921,
+      "max_abs_diff": 32.66660035380832,
+      "mean_abs_diff": 11.719432596747508,
+      "median_abs_diff": 7.213826337825978
+    }
+  ],
+  "gencode_lengths": {
+    "source": "GENCODE",
+    "release": 44,
+    "assembly": "GRCh38",
+    "file": "gencode.v44.annotation.gtf.gz",
+    "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_44/gencode.v44.annotation.gtf.gz",
+    "length_definition": "exon union length per gene_id (version suffix stripped)",
+    "n_genes": 62700,
+    "sha256_lengths_tsv": "d9f84569068681f2f50ae3dbba777e3517a4bf1590552464c12f3c77517e8456",
+    "gtf_bytes": 49721965
+  },
+  "label": "pin implementation validated against official Bioconductor RNAAgeCalc 1.22.0; residual score gaps are expr-path (CPM vs FPKM/lengthDB), not coefficient error"
+}

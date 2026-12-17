@@ -1,0 +1,76 @@
+{
+  "created": "2026-10-31T02:20:00+04:00",
+  "note": "Pasta pin + T1a Pasta \u0394age manifests",
+  "files": [
+    {
+      "path": "data/manifests/t1a_pasta_summary.tsv",
+      "sha256": "313d42db27ca4ae28507c61a9a04496979a42a8fb98f100e0f37ff303aaa893d",
+      "bytes": 461
+    },
+    {
+      "path": "data/manifests/t1a_pasta_inference.json",
+      "sha256": "325996cd8c499ea05c77538092c2dc8ea3e9b00760f63512b86ba98ba9289657",
+      "bytes": 19499
+    },
+    {
+      "path": "data/manifests/t1a_pasta_obs_by_donor.tsv",
+      "sha256": "f49642a3a33dc74b8fa873310900ec88f7e0a69b6c99eb57445dee4b351eb9e9",
+      "bytes": 268
+    },
+    {
+      "path": "data/manifests/t1a_pasta_run_manifest.json",
+      "sha256": "7fb15fedc670361f19d43dfe77d57e68a0802c1332b40b913bff8ba0d4c03f38",
+      "bytes": 2412
+    },
+    {
+      "path": "third_party/pasta_pin/pasta_coefs_lambda_min.tsv",
+      "sha256": "3b68f1eaaf7684146ad6786256a7a0fd956ad8b5ff2c5c32f2c68c8c9c802842",
+      "bytes": 303270
+    },
+    {
+      "path": "third_party/pasta_pin/v_genes_model.txt",
+      "sha256": "112bac398808052645b99b287d9cb7fc4983d5d00dd8651bb995ca6bed65de84",
+      "bytes": 129808
+    },
+    {
+      "path": "third_party/pasta_pin/beta_Pasta.txt",
+      "sha256": "f2e59caaecf6f2282706c8c6e3a0302cb61ce97a2d579afef42e44911ec1099a",
+      "bytes": 18
+    },
+    {
+      "path": "third_party/pasta_pin/COMMIT.txt",
+      "sha256": "7768ba47cdec5e60156b556550fe1f833dffecdee43c26b298f0b9837bcc79ff",
+      "bytes": 41
+    },
+    {
+      "path": "third_party/pasta_pin/SHA256SUMS",
+      "sha256": "b9d0ac44d63dfb063d4ce08cf20875abf94d5495a57bbc4cd9e6d0b3d2e650b8",
+      "bytes": 321
+    },
+    {
+      "path": "data/manifests/t1a_pasta_per_condition.tsv",
+      "sha256": "691da747f82be91ed1816944524768efdc62063721f5f211ecad5f28487e4ed9",
+      "bytes": 21210
+    },
+    {
+      "path": "third_party/pasta_pin/cvfit_Pasta.rda (gitignored rda; re-fetch via COMMIT)",
+      "sha256": "158a9ec9d9e53786c85bfc8af3593bfa99ae4bc949c4ad3f2afb767c14befa56",
+      "bytes": null
+    },
+    {
+      "path": "third_party/pasta_pin/beta_Pasta.rda (gitignored rda; re-fetch via COMMIT)",
+      "sha256": "b4a1891b7ed0737fbb784a89f6e00a9dfa07a15fa53359975f78f42fe92722e8",
+      "bytes": null
+    },
+    {
+      "path": "third_party/pasta_pin/v_genes_model.rda (gitignored rda; re-fetch via COMMIT)",
+      "sha256": "42289278a0a0d5171af23b108b086deea7b413d287559a9ec39cf7c76269cb5f",
+      "bytes": null
+    },
+    {
+      "path": "third_party/pasta_pin/LICENSE (gitignored rda; re-fetch via COMMIT)",
+      "sha256": "ad4a8543e4193b5a151e30926e601e435c5c533b1b78e3e70e4dc5f07f573ac0",
+      "bytes": null
+    }
+  ]
+}

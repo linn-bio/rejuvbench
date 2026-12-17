@@ -1,0 +1,160 @@
+{
+  "protocol": "Per outer LODO fold: HVG top-5000 + min_mean on train-donor libraries only; DEG WMSE weights from Welch |t| of train genotype mean vs other train genotype means (test profile never enters weights). Nested CV \u03b1 for ridge/embeds on train donors.",
+  "ranking_changed_vs_pooled_nested": true,
+  "primary_board_recommendation": "per_fold_train_HVG_DEG",
+  "fold_gene_stats": [
+    {
+      "test_donor": "D2",
+      "n_train_libs": 748,
+      "n_genes": 5000,
+      "n_overlap_with_pooled_hvg": 4926,
+      "jaccard_pooled_hvg": 0.9708316909735909
+    },
+    {
+      "test_donor": "D3",
+      "n_train_libs": 498,
+      "n_genes": 5000,
+      "n_overlap_with_pooled_hvg": 4601,
+      "jaccard_pooled_hvg": 0.8521948508983145
+    },
+    {
+      "test_donor": "D4",
+      "n_train_libs": 736,
+      "n_genes": 5000,
+      "n_overlap_with_pooled_hvg": 4876,
+      "jaccard_pooled_hvg": 0.9516003122560499
+    },
+    {
+      "test_donor": "D5",
+      "n_train_libs": 500,
+      "n_genes": 5000,
+      "n_overlap_with_pooled_hvg": 4568,
+      "jaccard_pooled_hvg": 0.8409425625920471
+    },
+    {
+      "test_donor": "D6",
+      "n_train_libs": 602,
+      "n_genes": 5000,
+      "n_overlap_with_pooled_hvg": 4727,
+      "jaccard_pooled_hvg": 0.8964536317087047
+    }
+  ],
+  "summary": [
+    {
+      "method": "additive",
+      "median_wmse": 0.2019691253445925,
+      "mean_wmse": 0.23801353528939231,
+      "median_drf_vs_mean": 0.217415920045642,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "n/a",
+      "rank_by_median_wmse": 1
+    },
+    {
+      "method": "mean",
+      "median_wmse": 0.2448884434163277,
+      "mean_wmse": 0.2879578297901043,
+      "median_drf_vs_mean": NaN,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "n/a",
+      "rank_by_median_wmse": 2
+    },
+    {
+      "method": "ridge_delta",
+      "median_wmse": 0.287077181638911,
+      "mean_wmse": 0.607588677995835,
+      "median_drf_vs_mean": -0.34786676311497666,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "nested_LODO_CV_train_donors",
+      "rank_by_median_wmse": 3
+    },
+    {
+      "method": "embed_gene2vec",
+      "median_wmse": 0.32779670104894737,
+      "mean_wmse": 0.9034282056809497,
+      "median_drf_vs_mean": -0.45132494238718546,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "nested_LODO_CV_train_donors",
+      "rank_by_median_wmse": 4
+    },
+    {
+      "method": "embed_geneformer_v1",
+      "median_wmse": 0.33038942828148465,
+      "mean_wmse": 0.8951578530524552,
+      "median_drf_vs_mean": -0.4591817733967827,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "nested_LODO_CV_train_donors",
+      "rank_by_median_wmse": 5
+    },
+    {
+      "method": "control",
+      "median_wmse": 0.45552725794878235,
+      "mean_wmse": 1.151911276488702,
+      "median_drf_vs_mean": -0.6347337059008433,
+      "n": 80,
+      "gene_policy": "per_fold_train_HVG_top5000",
+      "deg_policy": "train_genotype_means_only",
+      "alpha_policy": "n/a",
+      "rank_by_median_wmse": 6
+    }
+  ],
+  "compare": [
+    {
+      "method": "additive",
+      "pooled_hvg_nested_median_wmse": 0.28673982039342083,
+      "perfold_hvg_trainDEG_median_wmse": 0.2019691253445925,
+      "delta_perfold_minus_pooled": -0.08477069504882834,
+      "perfold_rank": 1,
+      "pooled_rank": 1,
+      "rank_changed": false
+    },
+    {
+      "method": "mean",
+      "pooled_hvg_nested_median_wmse": 1.360924434418381,
+      "perfold_hvg_trainDEG_median_wmse": 0.2448884434163277,
+      "delta_perfold_minus_pooled": -1.1160359910020534,
+      "perfold_rank": 2,
+      "pooled_rank": 5,
+      "rank_changed": true
+    },
+    {
+      "method": "ridge_delta",
+      "pooled_hvg_nested_median_wmse": 0.2894452126048267,
+      "perfold_hvg_trainDEG_median_wmse": 0.287077181638911,
+      "delta_perfold_minus_pooled": -0.0023680309659157017,
+      "perfold_rank": 3,
+      "pooled_rank": 2,
+      "rank_changed": true
+    },
+    {
+      "method": "embed_gene2vec",
+      "pooled_hvg_nested_median_wmse": 0.2911652647912817,
+      "perfold_hvg_trainDEG_median_wmse": 0.32779670104894737,
+      "delta_perfold_minus_pooled": 0.036631436257665684,
+      "perfold_rank": 4,
+      "pooled_rank": 4,
+      "rank_changed": false
+    },
+    {
+      "method": "embed_geneformer_v1",
+      "pooled_hvg_nested_median_wmse": 0.291161263351386,
+      "perfold_hvg_trainDEG_median_wmse": 0.33038942828148465,
+      "delta_perfold_minus_pooled": 0.039228164930098675,
+      "perfold_rank": 5,
+      "pooled_rank": 3,
+      "rank_changed": true
+    }
+  ],
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T22:32:04.412717+00:00"
+}

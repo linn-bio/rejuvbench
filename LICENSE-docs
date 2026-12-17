@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright 2026 Linn Bio
+
+Scope: the manuscript, supplementary material and other documentation in
+this repository — everything under `docs/` and every Markdown (`*.md`) file
+elsewhere in the repository — is licensed under the Creative Commons
+Attribution 4.0 International License.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Source code and scripts (everything not covered above) are licensed under the
+Apache License, Version 2.0; see `LICENSE`.
+
+Third-party material is NOT covered by either license. Public datasets
+(GEO, Coriell, published supplements), pinned third-party resources under
+`third_party/`, and third-party model weights remain under their original
+terms; see `docs/papers/rejuvbench/license-matrix-v0.1.md`.

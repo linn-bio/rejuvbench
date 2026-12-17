@@ -1,0 +1,65 @@
+{
+  "task": "T1a_Pasta_delta_age",
+  "accession": "GSE325735",
+  "\u53e3\u5f84": "LODO; Pasta on log1p(CPM)\u2192rank; \u0394age = Pasta(x)-Pasta(within-donor ctrl)",
+  "ridge_alpha": 1.0,
+  "n_conditions": 80,
+  "n_pasta_genes_present": 8113,
+  "pasta_pin": {
+    "software": "pasta (jsalignon/pasta)",
+    "license": "MIT",
+    "git_commit": "58bcc7a69ee97f2dc9e3623ac86538c251ddd498",
+    "n_genes": 8113,
+    "beta_Pasta": -9.01243880762252,
+    "sha256": {
+      "cvfit_Pasta.rda": "158a9ec9d9e53786c85bfc8af3593bfa99ae4bc949c4ad3f2afb767c14befa56",
+      "beta_Pasta.rda": "b4a1891b7ed0737fbb784a89f6e00a9dfa07a15fa53359975f78f42fe92722e8",
+      "v_genes_model.rda": "42289278a0a0d5171af23b108b086deea7b413d287559a9ec39cf7c76269cb5f",
+      "LICENSE": "ad4a8543e4193b5a151e30926e601e435c5c533b1b78e3e70e4dc5f07f573ac0"
+    },
+    "pin_dir": "third_party/pasta_pin",
+    "preprocess": "log1p(CPM) \u2192 Pasta gene select \u2192 median impute \u2192 rank(ties=average) \u2192 glmnet lambda.min \u00d7 beta_Pasta",
+    "note": "Counsel 'evaluation readout only' confirm remains open in license-matrix; MIT code+weights used as frozen readout."
+  },
+  "summary": [
+    {
+      "model": "mean",
+      "n": 80,
+      "median_abs_err": 17.322649858745407,
+      "mean_abs_err": 21.3446263331764,
+      "sign_concord_rate": 0.725,
+      "median_delta_pred": -15.723706225266817,
+      "median_delta_obs": -3.896545878070155
+    },
+    {
+      "model": "control",
+      "n": 80,
+      "median_abs_err": 21.484515734063436,
+      "mean_abs_err": 24.56825703501549,
+      "sign_concord_rate": 0.6875,
+      "median_delta_pred": -33.34320426006252,
+      "median_delta_obs": -3.896545878070155
+    },
+    {
+      "model": "additive",
+      "n": 80,
+      "median_abs_err": 12.442908051114804,
+      "mean_abs_err": 15.601694774367179,
+      "sign_concord_rate": 0.675,
+      "median_delta_pred": -4.643658262936189,
+      "median_delta_obs": -3.896545878070155
+    },
+    {
+      "model": "ridge_delta",
+      "n": 80,
+      "median_abs_err": 11.878335278903137,
+      "mean_abs_err": 15.34817123920168,
+      "sign_concord_rate": 0.675,
+      "median_delta_pred": -4.066167882066175,
+      "median_delta_obs": -3.896545878070155
+    }
+  ],
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T18:11:31.960948+00:00"
+}

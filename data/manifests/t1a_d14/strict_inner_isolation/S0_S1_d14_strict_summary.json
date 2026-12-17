@@ -1,0 +1,144 @@
+{
+  "task": "T1a_D14_strict_inner_isolation_S0_S1_reaggregation",
+  "protocol": "Strict inner-fold isolation per_condition (v0.9.1); S1 drops Fleischer-overlapping donor D2 (n=80 -> 71); re-aggregation only, not a retrain",
+  "metric": "median deg_wmse (condition-first 3-seed median for random_* families)",
+  "fleischer_overlap_t1a_donors": [
+    "D2"
+  ],
+  "all_12_ranks_invariant": true,
+  "max_abs_delta_linear_and_embed": 0.017507184551200206,
+  "models": [
+    {
+      "model": "ridge_delta",
+      "S0_median_deg_wmse": 0.18992375338929796,
+      "S1_median_deg_wmse": 0.1932946926877165,
+      "delta_S0_minus_S1": -0.003370939298418557,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 1,
+      "S1_rank": 1,
+      "rank_invariant": true
+    },
+    {
+      "model": "additive",
+      "S0_median_deg_wmse": 0.20196911944708634,
+      "S1_median_deg_wmse": 0.20513848765791654,
+      "delta_S0_minus_S1": -0.0031693682108301924,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 2,
+      "S1_rank": 2,
+      "rank_invariant": true
+    },
+    {
+      "model": "mean",
+      "S0_median_deg_wmse": 0.24488843989368853,
+      "S1_median_deg_wmse": 0.2545927148745934,
+      "delta_S0_minus_S1": -0.00970427498090487,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 3,
+      "S1_rank": 3,
+      "rank_invariant": true
+    },
+    {
+      "model": "embed_gene2vec",
+      "S0_median_deg_wmse": 0.31655779506532067,
+      "S1_median_deg_wmse": 0.29905061051412046,
+      "delta_S0_minus_S1": 0.017507184551200206,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 4,
+      "S1_rank": 4,
+      "rank_invariant": true
+    },
+    {
+      "model": "embed_geneformer_v1",
+      "S0_median_deg_wmse": 0.32546039153388784,
+      "S1_median_deg_wmse": 0.311379562757672,
+      "delta_S0_minus_S1": 0.014080828776215859,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 5,
+      "S1_rank": 5,
+      "rank_invariant": true
+    },
+    {
+      "model": "rff_residual_pca",
+      "S0_median_deg_wmse": 0.3299018207189798,
+      "S1_median_deg_wmse": 0.32945182500237563,
+      "delta_S0_minus_S1": 0.0004499957166041457,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 6,
+      "S1_rank": 6,
+      "rank_invariant": true
+    },
+    {
+      "model": "shuffle_gene2vec",
+      "S0_median_deg_wmse": 0.333945038551271,
+      "S1_median_deg_wmse": 0.3304502876240146,
+      "delta_S0_minus_S1": 0.0034947509272563737,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 7,
+      "S1_rank": 7,
+      "rank_invariant": true
+    },
+    {
+      "model": "shuffle_geneformer_v1",
+      "S0_median_deg_wmse": 0.3430796988168059,
+      "S1_median_deg_wmse": 0.3369110105915216,
+      "delta_S0_minus_S1": 0.006168688225284269,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 8,
+      "S1_rank": 8,
+      "rank_invariant": true
+    },
+    {
+      "model": "random_gene2vec",
+      "S0_median_deg_wmse": 0.3441976033873295,
+      "S1_median_deg_wmse": 0.33876915458465395,
+      "delta_S0_minus_S1": 0.005428448802675567,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 9,
+      "S1_rank": 9,
+      "rank_invariant": true
+    },
+    {
+      "model": "random_geneformer_v1",
+      "S0_median_deg_wmse": 0.34830150944618277,
+      "S1_median_deg_wmse": 0.3415543787476473,
+      "delta_S0_minus_S1": 0.006747130698535442,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 10,
+      "S1_rank": 10,
+      "rank_invariant": true
+    },
+    {
+      "model": "control",
+      "S0_median_deg_wmse": 0.35644931774004507,
+      "S1_median_deg_wmse": 0.3529087628699805,
+      "delta_S0_minus_S1": 0.0035405548700645495,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 11,
+      "S1_rank": 11,
+      "rank_invariant": true
+    },
+    {
+      "model": "mlp_residual_pca",
+      "S0_median_deg_wmse": 0.4534812275973952,
+      "S1_median_deg_wmse": 0.4630723350459921,
+      "delta_S0_minus_S1": -0.009591107448596925,
+      "S0_n": 80,
+      "S1_n": 71,
+      "S0_rank": 12,
+      "S1_rank": 12,
+      "rank_invariant": true
+    }
+  ]
+}

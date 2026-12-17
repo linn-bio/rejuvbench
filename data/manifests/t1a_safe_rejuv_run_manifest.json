@@ -1,0 +1,84 @@
+{
+  "task": "T1a_SAFE_REJUV_Pasta_coupling_D12",
+  "definition": "SAFE-REJUV iff id_pass AND Pasta \u0394age < 0 (younger) AND sen_code != SEN-UP (SEN-DOWN or SEN-FLAT OK).",
+  "n_conditions": 80,
+  "models": [
+    "obs",
+    "mean",
+    "control",
+    "additive",
+    "ridge_delta"
+  ],
+  "summary": [
+    {
+      "model": "obs",
+      "n": 80,
+      "delta_age_younger_rate": 0.6,
+      "id_pass_rate": 0.575,
+      "sen_up_rate": 0.45,
+      "safe_rejuv_rate": 0.175
+    },
+    {
+      "model": "mean",
+      "n": 80,
+      "delta_age_younger_rate": 0.6,
+      "id_pass_rate": 0.55,
+      "sen_up_rate": 0.375,
+      "safe_rejuv_rate": 0.225
+    },
+    {
+      "model": "control",
+      "n": 80,
+      "delta_age_younger_rate": 0.5375,
+      "id_pass_rate": 0.7625,
+      "sen_up_rate": 0.2375,
+      "safe_rejuv_rate": 0.3
+    },
+    {
+      "model": "additive",
+      "n": 80,
+      "delta_age_younger_rate": 0.675,
+      "id_pass_rate": 0.6625,
+      "sen_up_rate": 0.3,
+      "safe_rejuv_rate": 0.2375
+    },
+    {
+      "model": "ridge_delta",
+      "n": 80,
+      "delta_age_younger_rate": 0.675,
+      "id_pass_rate": 0.6625,
+      "sen_up_rate": 0.3,
+      "safe_rejuv_rate": 0.2375
+    }
+  ],
+  "wcb_vs_mean": {
+    "obs": {
+      "mean_diff": -0.01944444444444444,
+      "ci_low": -0.17545280265390187,
+      "ci_high": 0.13587259044830388,
+      "n_donors": 5
+    },
+    "control": {
+      "mean_diff": 0.05,
+      "ci_low": -0.02348469228349534,
+      "ci_high": 0.12348469228349535,
+      "n_donors": 5
+    },
+    "additive": {
+      "mean_diff": 0.12722222222222224,
+      "ci_low": -0.17264914327124362,
+      "ci_high": 0.4250464243899922,
+      "n_donors": 5
+    },
+    "ridge_delta": {
+      "mean_diff": 0.12722222222222224,
+      "ci_low": -0.17264914327124362,
+      "ci_high": 0.4250464243899922,
+      "n_donors": 5
+    }
+  },
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T22:09:37.811603+00:00",
+  "disclaimer": "No superiority claims; ID gate is diagnostic (D12.1)."
+}

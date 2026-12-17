@@ -1,0 +1,100 @@
+{
+  "task": "T1a_ID_gate_diagnostic_D12",
+  "n_obs": 80,
+  "n_shrink_rows": 480,
+  "lambdas": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "obs_summary": {
+    "n": 80,
+    "id_pass_rate_obs_lodo_tau": 0.85,
+    "id_pass_rate_ctrl_tau_on_obs": 0.575,
+    "by_donor_obs_lodo": {
+      "D2": 0.8888888888888888,
+      "D3": 0.8421052631578947,
+      "D4": 0.7,
+      "D5": 0.9444444444444444,
+      "D6": 0.8333333333333334
+    },
+    "by_donor_ctrl_tau": {
+      "D2": 0.8888888888888888,
+      "D3": 0.15789473684210525,
+      "D4": 0.0,
+      "D5": 0.8888888888888888,
+      "D6": 0.7916666666666666
+    }
+  },
+  "shrinkage_summary": [
+    {
+      "base_model": "additive",
+      "lambda": 0.0,
+      "shrinkage": 1.0,
+      "n": 80,
+      "id_pass_rate": 0.55
+    },
+    {
+      "base_model": "additive",
+      "lambda": 0.5,
+      "shrinkage": 0.5,
+      "n": 80,
+      "id_pass_rate": 0.5125
+    },
+    {
+      "base_model": "additive",
+      "lambda": 1.0,
+      "shrinkage": 0.0,
+      "n": 80,
+      "id_pass_rate": 0.6625
+    },
+    {
+      "base_model": "ridge_delta",
+      "lambda": 0.0,
+      "shrinkage": 1.0,
+      "n": 80,
+      "id_pass_rate": 0.55
+    },
+    {
+      "base_model": "ridge_delta",
+      "lambda": 0.5,
+      "shrinkage": 0.5,
+      "n": 80,
+      "id_pass_rate": 0.5375
+    },
+    {
+      "base_model": "ridge_delta",
+      "lambda": 1.0,
+      "shrinkage": 0.0,
+      "n": 80,
+      "id_pass_rate": 0.6625
+    }
+  ],
+  "decision": {
+    "both_models_monotone_rising_with_shrinkage": false,
+    "results_wording": "FALLBACK: demote ID gate to diagnostic \u2014 threshold not cleanly decoupled from shrinkage",
+    "per_model": {
+      "additive": {
+        "pass_rates_lambda_1_0.5_0": [
+          0.6625,
+          0.5125,
+          0.55
+        ],
+        "monotone_rising_with_shrinkage": false
+      },
+      "ridge_delta": {
+        "pass_rates_lambda_1_0.5_0": [
+          0.6625,
+          0.5375,
+          0.55
+        ],
+        "monotone_rising_with_shrinkage": false
+      }
+    }
+  },
+  "identity_set": "FIBROBLAST_IDENTITY_MSIGDB_C8_CONSENSUS_ge2_v0.1",
+  "n_genes_matched": 114,
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T22:08:30.965104+00:00"
+}

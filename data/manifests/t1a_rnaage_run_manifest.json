@@ -1,0 +1,79 @@
+{
+  "task": "T1a_RNAAgeCalc_delta_age",
+  "accession": "GSE325735",
+  "\u53e3\u5f84": "LODO; RNAAgeCalc skin/DESeq2 on log2(CPM+1) as FPKM proxy; \u0394age = age(x)-age(within-donor ctrl)",
+  "ridge_alpha": 1.0,
+  "n_conditions": 80,
+  "n_signature_genes_matched": 588,
+  "n_signature_genes_listed": 659,
+  "rnaage_pin": {
+    "tool": "RNAAgeCalc",
+    "tissue": "skin",
+    "signature": "DESeq2",
+    "n_genes": 659,
+    "pin_dir": "/workspace/virtual-cell-aging/third_party/rnaagecalc_pin",
+    "upstream": {
+      "tool": "RNAAgeCalc",
+      "version": "1.14.0",
+      "bioconductor_release": "3.18",
+      "git_commit": "da4cd15",
+      "license": "GPL-2",
+      "tissue": "skin",
+      "signature": "DESeq2",
+      "stype": "all",
+      "n_features_including_intercept": 660,
+      "sha256_coefs": "f14729723c6a2ee7ee51d4535e9945335b2099b93f5bea0a8ddfbe2456a31ff1",
+      "scoring": "RNAAge = intercept + sum_g coef_g * log2(expr_g + 1); expr = CPM used as FPKM proxy (gene-length table not pinned; documented sensitivity approximation)",
+      "source_url": "https://bioconductor.org/packages/3.18/bioc/html/RNAAgeCalc.html",
+      "citation": "Ren X, Kuan PF. PLoS One. 2020;15(8):e0237006. doi:10.1371/journal.pone.0237006",
+      "redistribution_note": "Coefficient table extracted from RNAAgeCalc sysdata for internal evaluation pin; do not treat as a Linn-authored clock. Prefer Bioconductor install for full package; GPL-2 obligations apply if redistributing combined work."
+    }
+  },
+  "pasta_concordance": {
+    "n": 80,
+    "sign_concord_obs_delta_pasta_vs_rnaage": 0.425,
+    "note": "CLOCK-DISCORD rate = 1 - concord on observed \u0394age sign"
+  },
+  "summary": [
+    {
+      "model": "mean",
+      "n": 80,
+      "median_abs_err": 13.977143352574053,
+      "mean_abs_err": 18.835432767991925,
+      "sign_concord_rate": 0.45,
+      "median_delta_pred": 6.353955274412115,
+      "median_delta_obs": 2.0799347067073555
+    },
+    {
+      "model": "control",
+      "n": 80,
+      "median_abs_err": 11.340848297880115,
+      "mean_abs_err": 16.33360074286294,
+      "sign_concord_rate": 0.5625,
+      "median_delta_pred": 4.462023966898286,
+      "median_delta_obs": 2.0799347067073555
+    },
+    {
+      "model": "additive",
+      "n": 80,
+      "median_abs_err": 13.244541558392733,
+      "mean_abs_err": 14.23057719242802,
+      "sign_concord_rate": 0.3375,
+      "median_delta_pred": -2.519456550452375,
+      "median_delta_obs": 2.0799347067073555
+    },
+    {
+      "model": "ridge_delta",
+      "n": 80,
+      "median_abs_err": 12.10728045940737,
+      "mean_abs_err": 13.77082658624679,
+      "sign_concord_rate": 0.3375,
+      "median_delta_pred": -1.68565779702039,
+      "median_delta_obs": 2.0799347067073555
+    }
+  ],
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "timestamp_utc": "2026-10-30T20:02:31.784933+00:00",
+  "license_note": "GPL-2 coefficient pin from Bioconductor RNAAgeCalc 1.14.0; sensitivity readout only"
+}

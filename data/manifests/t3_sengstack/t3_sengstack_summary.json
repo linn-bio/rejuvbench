@@ -1,0 +1,58 @@
+{
+  "task": "T3_Sengstack_methodological_positive_control",
+  "rules_file": "docs/papers/rejuvbench/phase2-gate-rules-v0.1.md",
+  "scope": "methodological only; single neonatal donor; NOT LODO; [PATENT-FIRST]",
+  "design_note": "PD14/PD32 = passage aging axis; SampleName=UNKNOWN = Perturb-seq screen; delta = guide vs NT within screen",
+  "deposit": {
+    "figshare_article": "https://doi.org/10.6084/m9.figshare.30898748",
+    "file": "/workspace/virtual-cell-aging/data/external/sengstack/exp3_merged_not_normalized.h5ad",
+    "sha256": "be24500e4f0821885b75e54d12cc57b1e3a3881ae97cc6ff10fb99a0190ceb07",
+    "license": "CC BY 4.0",
+    "filename": "exp3_merged_not_normalized.h5ad",
+    "git": "h5ad NOT committed; use scripts/download_sengstack_t3.py",
+    "download_url": "https://ndownloader.figshare.com/files/60428597",
+    "figshare_file_id": 60428597
+  },
+  "n_cells": 36514,
+  "n_genes_full": 36601,
+  "n_hvg": 5000,
+  "n_early_ctrl": 581,
+  "n_late_ctrl": 4348,
+  "n_nt_screen": 4417,
+  "published_hits": [
+    [
+      "EZH2",
+      "CRA"
+    ],
+    [
+      "E2F3",
+      "CRA"
+    ],
+    [
+      "STAT3",
+      "CRI"
+    ],
+    [
+      "ZFX",
+      "CRI"
+    ]
+  ],
+  "median_concordance_published_hits": 0.2914219974777321,
+  "nt_split_control_concordance": -0.1978196897540462,
+  "median_concordance_random_CRA": 0.21801735616901613,
+  "n_random_CRA_scored": 196,
+  "frac_random_ge_hit_median": 0.34183673469387754,
+  "C2_note": "Random-CRA null: hit median is not required to clear 95% of random under locked C1; empirical frac_random_ge_hit_median=0.34183673469387754",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "numpy": "2.5.4",
+  "timestamp_utc": "2026-10-30T23:29:09.366616+00:00",
+  "C1_literal": true,
+  "C2_pass": false,
+  "C2_empirical_frac_random_ge_hit": 0.34183673469387754,
+  "joint_positive_control": "inconclusive",
+  "narrative_d16": "C1 (pre-registered v0.1) literal yes; C2 fail (frac\u22480.34 vs random); inconclusive \u2014 positive control did not demonstrate metric-bar sensitivity. Do not claim a successful T3 positive control. Forward joint rule: phase2-gate-rules-v0.2.md",
+  "rules_file_scoring": "docs/papers/rejuvbench/phase2-gate-rules-v0.1.md",
+  "rules_file_forward": "docs/papers/rejuvbench/phase2-gate-rules-v0.2.md",
+  "C1_pass_note": "REMOVED key C1_pass; use C1_literal under v0.1 only; NOT joint establishment"
+}

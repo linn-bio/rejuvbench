@@ -1,0 +1,161 @@
+condition_id	donor	clock	coverage	n_signature	n_present	pass_floor	pass_appendix_0_50	n_matrix_missing	n_length_missing	n_many_to_one	n_mean_imputed
+D3 / AG12657 / HDAC1 / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / HDAC1 / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / OGT / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / OGT / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / OSKM / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / OSKM / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / PPP1CB / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / PPP1CB / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / RNASEL / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / RNASEL / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SIRT1 / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SIRT1 / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SLC2A13 / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SLC2A13 / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SRSF1 / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SRSF1 / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / WDTC1 / Dox_1000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / WDTC1 / Dox_1000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / OGT / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / OGT / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / OSKM / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / OSKM / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / PPP1CB / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / PPP1CB / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SIRT1 / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SIRT1 / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SLC2A13 / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SLC2A13 / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SRSF1 / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SRSF1 / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / WDTC1 / Dox_1000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / WDTC1 / Dox_1000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / HDAC1 / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / HDAC1 / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / OGT / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / OGT / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / PPP1CB / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / PPP1CB / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / RNASEL / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / RNASEL / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SIRT1 / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SIRT1 / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SLC2A13 / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SLC2A13 / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SRSF1 / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SRSF1 / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / WDTC1 / Dox_1000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / WDTC1 / Dox_1000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / HDAC1 / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / HDAC1 / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / OGT / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / OGT / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / PPP1CB / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / PPP1CB / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / RNASEL / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / RNASEL / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SIRT1 / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SIRT1 / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SLC2A13 / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SLC2A13 / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SRSF1 / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SRSF1 / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / WDTC1 / Dox_2000ng/mL, 3days	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / WDTC1 / Dox_2000ng/mL, 3days	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / HDAC1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / HDAC1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / OGT / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / OGT / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / PPP1CB / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / PPP1CB / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / RNASEL / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / RNASEL / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SIRT1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SIRT1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SLC2A13 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SLC2A13 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / SRSF1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / SRSF1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG06294A / WDTC1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG06294A / WDTC1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / HDAC1 / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / HDAC1 / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / OGT / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / OGT / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / PPP1CB / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / PPP1CB / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / RNASEL / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / RNASEL / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SIRT1 / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SIRT1 / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SLC2A13 / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SLC2A13 / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SRSF1 / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SRSF1 / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / WDTC1 / Dox_2000ng/mL, 3days	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / WDTC1 / Dox_2000ng/mL, 3days	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / HDAC1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / HDAC1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / OGT / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / OGT / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / OSKM / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / OSKM / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / PPP1CB / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / PPP1CB / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / RNASEL / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / RNASEL / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / SIRT1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / SIRT1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / SLC2A13 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / SLC2A13 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / SRSF1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / SRSF1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D6 / AG09697 / WDTC1 / Dox_2000ng/mL, 3days	D6	pasta	1	8113	8113	true	true				
+D6 / AG09697 / WDTC1 / Dox_2000ng/mL, 3days	D6	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / HDAC1 / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / HDAC1 / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / OGT / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / OGT / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / OSKM / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / OSKM / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / PPP1CB / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / PPP1CB / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / RNASEL / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / RNASEL / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / SIRT1 / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / SIRT1 / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / SLC2A13 / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / SLC2A13 / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / SRSF1 / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / SRSF1 / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / WDTC1 / Dox_2000ng/mL, 3days	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / WDTC1 / Dox_2000ng/mL, 3days	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / HDAC1 / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / HDAC1 / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / OGT / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / OGT / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / OSKM / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / OSKM / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / PPP1CB / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / PPP1CB / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / RNASEL / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / RNASEL / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / SIRT1 / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / SIRT1 / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / SLC2A13 / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / SLC2A13 / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / SRSF1 / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / SRSF1 / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D2 / AG12587 / WDTC1 / Dox_2000ng/mL, 3days	D2	pasta	1	8113	8113	true	true				
+D2 / AG12587 / WDTC1 / Dox_2000ng/mL, 3days	D2	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / OSKM / Dox_1000ng/mL, 3d-ON	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / OSKM / Dox_1000ng/mL, 3d-ON	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / OSKM / Dox_1000ng/mL, 3d-ON	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / OSKM / Dox_1000ng/mL, 3d-ON	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D3 / AG12657 / SRSF1 / Dox_1000ng/mL, 3d-ON	D3	pasta	1	8113	8113	true	true				
+D3 / AG12657 / SRSF1 / Dox_1000ng/mL, 3d-ON	D3	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D5 / AG16359 / SRSF1 / Dox_1000ng/mL, 3d-ON	D5	pasta	1	8113	8113	true	true				
+D5 / AG16359 / SRSF1 / Dox_1000ng/mL, 3d-ON	D5	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69
+D4 / AG13369 / SRSF1 / Dox_1000ng/mL, 3d-ON	D4	pasta	1	8113	8113	true	true				
+D4 / AG13369 / SRSF1 / Dox_1000ng/mL, 3d-ON	D4	rnaage_official	0.8952959029	659	590	true	true	69	1288	182	69

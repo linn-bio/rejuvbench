@@ -1,0 +1,840 @@
+gsm	library	organism	title	cell_line	cell_type	genotype	treatment	batch	source_name
+GSM9611422	S1	Homo sapiens	M29 WT line	AG04054B	Fibroblast	WT	NT	LIB047784	AG04054B
+GSM9611423	S2	Homo sapiens	M69 WT line	AG12587	Fibroblast	WT	NT	LIB047784	AG12587
+GSM9611424	S3	Homo sapiens	M86 WT line	AG13349A	Fibroblast	WT	NT	LIB047784	AG13349A
+GSM9611425	S4	Homo sapiens	M94 WT line	AG08433C	Fibroblast	WT	NT	LIB047784	AG08433C
+GSM9611426	S5	Homo sapiens	F3 line with Dox-inducible GFP transgene, Dox_250ng/mL	F3	iPSC	GFP	Dox_250ng/mL, 3days	LIB047784	F3
+GSM9611427	S6	Homo sapiens	F3 line with Dox-inducible GFP transgene, Dox_2000ng/mL	F3	iPSC	GFP	Dox_2000ng/mL, 3days	LIB047784	F3
+GSM9611428	S7	Homo sapiens	F3 line with Dox-inducible OTX2 transgene	F3	iPSC	OTX2	NT	LIB047784	F3
+GSM9611429	S8	Homo sapiens	F3 line with Dox-inducible ZGLP1 transgene	F3	iPSC	ZGLP1	NT	LIB047784	F3
+GSM9611430	S9	Homo sapiens	B6 line, P0	B6	iPSC	WT	NT	LIB048130	B6
+GSM9611431	S10	Homo sapiens	B6 line, P+2	B6	iPSC	WT	NT	LIB048130	B6
+GSM9611432	S11	Homo sapiens	B6 line, P+10	B6	iPSC	WT	NT	LIB048130	B6
+GSM9611433	S12	Homo sapiens	F3 line with Dox-inducible ZGLP1 transgene, Dox_2000ng/mL	F3	iPSC	ZGLP1	Dox_2000ng/mL, 3days	LIB048130	F3
+GSM9611434	S13	Homo sapiens	M29 WT line, No Rapa	AG04054B	Fibroblast	WT	NT	LIB048130	AG04054B
+GSM9611435	S14	Homo sapiens	M29 WT line, Rapa_100, 3 days	AG04054B	Fibroblast	WT	Rapa_100ng/mL, 3days	LIB048130	AG04054B
+GSM9611436	S15	Homo sapiens	M94 WT line, No Rapa	AG08433C	Fibroblast	WT	NT	LIB048130	AG08433C
+GSM9611437	S16	Homo sapiens	M94 WT line, 100ng/mL Rapa, 3 days	AG08433C	Fibroblast	WT	Rapa_100ng/mL, 3days	LIB048130	AG08433C
+GSM9611438	S17	Homo sapiens	M36 WT line, No Rapa	AG11557A	Fibroblast	WT	NT	LIB049469	AG11557A
+GSM9611439	S18	Homo sapiens	M36 WT line, Rapa_100ng/mL, 24h	AG11557A	Fibroblast	WT	Rapa_100ng/mL_24h	LIB049469	AG11557A
+GSM9611440	S19	Homo sapiens	M36 WT line, Rapa_100ng/mL, 48h	AG11557A	Fibroblast	WT	Rapa_100ng/mL_48h	LIB049469	AG11557A
+GSM9611441	S20	Homo sapiens	M36 WT line, Rapa_100ng/mL, 72h	AG11557A	Fibroblast	WT	Rapa_100ng/mL_72h	LIB049469	AG11557A
+GSM9611442	S21	Homo sapiens	M55 WT line, No Rapa	AG05192B	Fibroblast	WT	NT	LIB049469	AG05192B
+GSM9611443	S22	Homo sapiens	M55 WT line, Rapa_100ng/mL, 24h	AG05192B	Fibroblast	WT	Rapa_100ng/mL_24h	LIB049469	AG05192B
+GSM9611444	S23	Homo sapiens	M55 WT line, Rapa_100ng/mL, 48h	AG05192B	Fibroblast	WT	Rapa_100ng/mL_48h	LIB049469	AG05192B
+GSM9611445	S24	Homo sapiens	M55 WT line, Rapa_100ng/mL, 72h	AG05192B	Fibroblast	WT	Rapa_100ng/mL_72h	LIB049469	AG05192B
+GSM9611446	S25	Homo sapiens	M73 WT line, No Rapa	AG05271B	Fibroblast	WT	NT	LIB049469	AG05271B
+GSM9611447	S26	Homo sapiens	M73 WT line, Rapa_100ng/mL, 24h	AG05271B	Fibroblast	WT	Rapa_100ng/mL_24h	LIB049469	AG05271B
+GSM9611448	S27	Homo sapiens	M73 WT line, Rapa_100ng/mL, 48h	AG05271B	Fibroblast	WT	Rapa_100ng/mL_48h	LIB049469	AG05271B
+GSM9611449	S28	Homo sapiens	M73 WT line, Rapa_100ng/mL, 72h	AG05271B	Fibroblast	WT	Rapa_100ng/mL_72h	LIB049469	AG05271B
+GSM9611450	S29	Homo sapiens	M92 WT line, No Rapa	AG04064B	Fibroblast	WT	NT	LIB049469	AG04064B
+GSM9611451	S30	Homo sapiens	M92 WT line, Rapa_100ng/mL, 24h	AG04064B	Fibroblast	WT	Rapa_100ng/mL_24h	LIB049469	AG04064B
+GSM9611452	S31	Homo sapiens	M92 WT line, Rapa_100ng/mL, 48h	AG04064B	Fibroblast	WT	Rapa_100ng/mL_48h	LIB049469	AG04064B
+GSM9611453	S32	Homo sapiens	M92 WT line, Rapa_100ng/mL, 72h	AG04064B	Fibroblast	WT	Rapa_100ng/mL_72h	LIB049469	AG04064B
+GSM9611454	S33	Homo sapiens	M41 WT line (isogenic with S34)	AG08906	Fibroblast	WT	NT	LIB050518	AG08906
+GSM9611455	S34	Homo sapiens	M55 WT line (isogenic with S33)	AG12657	Fibroblast	WT	NT	LIB050518	AG12657
+GSM9611456	S35	Homo sapiens	M52 WT line (isogenic with S36)	AG05186	Fibroblast	WT	NT	LIB050518	AG05186
+GSM9611457	S36	Homo sapiens	M68 WT line (isogenic with S35)	AG13369	Fibroblast	WT	NT	LIB050518	AG13369
+GSM9611458	S37	Homo sapiens	M60 WT line (isogenic with S38)	AG10883	Fibroblast	WT	NT	LIB050518	AG10883
+GSM9611459	S38	Homo sapiens	M79 WT line (isogenic with S37)	AG16359	Fibroblast	WT	NT	LIB050518	AG16359
+GSM9611460	S39	Homo sapiens	M66 WT line (isogenic with S40)	AG07141	Fibroblast	WT	NT	LIB050518	AG07141
+GSM9611461	S40	Homo sapiens	M66 WT iPSC line (isogenic with S39)	AG07141	iPSC	WT	NT	LIB050518	AG07141
+GSM9611462	S41	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Rep1	AG06294A	Fibroblast	SUMO1	NT	LIB051945	AG06294A
+GSM9611463	S42	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Rep2	AG06294A	Fibroblast	SUMO1	NT	LIB051945	AG06294A
+GSM9611464	S43	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, Rep1	AG06294A	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB051945	AG06294A
+GSM9611465	S44	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, Rep2	AG06294A	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB051945	AG06294A
+GSM9611466	S53	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052643	AG12657
+GSM9611467	S54	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052643	AG12657
+GSM9611468	S55	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052643	AG16359
+GSM9611469	S56	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052643	AG16359
+GSM9611470	A1	Homo sapiens	M55 line with Dox-inducible ACTG1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	ACTG1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611471	A2	Homo sapiens	M55 line with Dox-inducible ACTG1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	ACTG1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611472	A3	Homo sapiens	M55 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611473	A4	Homo sapiens	M55 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611474	A5	Homo sapiens	M55 line with Dox-inducible AKT1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	AKT1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611475	A6	Homo sapiens	M55 line with Dox-inducible AKT1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	AKT1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611476	A7	Homo sapiens	M55 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611477	A8	Homo sapiens	M55 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611478	A9	Homo sapiens	M55 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611479	A10	Homo sapiens	M55 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611480	A11	Homo sapiens	M55 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611481	A12	Homo sapiens	M55 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611482	A13	Homo sapiens	M55 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611483	A14	Homo sapiens	M55 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611484	A15	Homo sapiens	M55 line with Dox-inducible CDC34 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CDC34	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611485	A16	Homo sapiens	M55 line with Dox-inducible CDC34 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CDC34	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611486	A17	Homo sapiens	M55 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611487	A18	Homo sapiens	M55 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611488	A19	Homo sapiens	M55 line with Dox-inducible CDK2 transgene, Dox_1000ng/mL, P13, Rep1	AG12657	Fibroblast	CDK2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611489	A20	Homo sapiens	M55 line with Dox-inducible CDK2 transgene, Dox_1000ng/mL, P13, Rep2	AG12657	Fibroblast	CDK2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611490	A21	Homo sapiens	M55 line with Dox-inducible CDK4 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CDK4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611491	A22	Homo sapiens	M55 line with Dox-inducible CDK4 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CDK4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611492	A23	Homo sapiens	M55 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611493	A24	Homo sapiens	M55 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611494	A25	Homo sapiens	M55 line with Dox-inducible CHEK1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CHEK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611495	A26	Homo sapiens	M55 line with Dox-inducible CHEK1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CHEK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611496	A27	Homo sapiens	M55 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611497	A28	Homo sapiens	M55 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611498	A29	Homo sapiens	M55 line with Dox-inducible CTNNB1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CTNNB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611499	A30	Homo sapiens	M55 line with Dox-inducible CTNNB1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CTNNB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611500	A31	Homo sapiens	M55 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611501	A32	Homo sapiens	M55 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611502	A33	Homo sapiens	M55 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611503	A34	Homo sapiens	M55 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611504	A35	Homo sapiens	M55 line with Dox-inducible DDX3X transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	DDX3X	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611505	A36	Homo sapiens	M55 line with Dox-inducible DDX3X transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	DDX3X	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611506	A37	Homo sapiens	M55 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611507	A38	Homo sapiens	M55 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611508	A39	Homo sapiens	M55 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611509	A40	Homo sapiens	M55 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611510	A41	Homo sapiens	M55 line with Dox-inducible FAU transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	FAU	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611511	A42	Homo sapiens	M55 line with Dox-inducible FAU transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	FAU	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611512	A43	Homo sapiens	M55 line with Dox-inducible GART transgene, Dox_1000ng/mL, P13, Rep1	AG12657	Fibroblast	GART	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611513	A44	Homo sapiens	M55 line with Dox-inducible GART transgene, Dox_1000ng/mL, P13, Rep2	AG12657	Fibroblast	GART	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611514	A45	Homo sapiens	M55 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611515	A46	Homo sapiens	M55 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611516	A47	Homo sapiens	M55 line with Dox-inducible HDAC1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HDAC1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611517	A48	Homo sapiens	M55 line with Dox-inducible HDAC1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HDAC1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611518	A49	Homo sapiens	M55 line with Dox-inducible HDAC6 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HDAC6	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611519	A50	Homo sapiens	M55 line with Dox-inducible HDAC6 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HDAC6	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611520	A51	Homo sapiens	M55 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611521	A52	Homo sapiens	M55 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611522	A53	Homo sapiens	M55 line with Dox-inducible HNRNPA2B1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HNRNPA2B1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611523	A54	Homo sapiens	M55 line with Dox-inducible HNRNPA2B1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HNRNPA2B1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611524	A55	Homo sapiens	M55 line with Dox-inducible HSP90AB1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HSP90AB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611525	A56	Homo sapiens	M55 line with Dox-inducible HSP90AB1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HSP90AB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611526	A57	Homo sapiens	M55 line with Dox-inducible HSP90B1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HSP90B1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611527	A58	Homo sapiens	M55 line with Dox-inducible HSP90B1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HSP90B1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611528	A59	Homo sapiens	M55 line with Dox-inducible HSPA5 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HSPA5	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611529	A60	Homo sapiens	M55 line with Dox-inducible HSPA5 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HSPA5	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611530	A61	Homo sapiens	M55 line with Dox-inducible HSPA8 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HSPA8	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611531	A62	Homo sapiens	M55 line with Dox-inducible HSPA8 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HSPA8	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611532	A63	Homo sapiens	M55 line with Dox-inducible HSPD1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	HSPD1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611533	A64	Homo sapiens	M55 line with Dox-inducible HSPD1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	HSPD1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611534	A65	Homo sapiens	M55 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611535	A66	Homo sapiens	M55 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611536	A67	Homo sapiens	M55 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611537	A68	Homo sapiens	M55 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611538	A69	Homo sapiens	M55 line with Dox-inducible KDM6A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	KDM6A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611539	A70	Homo sapiens	M55 line with Dox-inducible KDM6A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	KDM6A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611540	A71	Homo sapiens	M55 line with Dox-inducible MAPK14 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	MAPK14	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611541	A72	Homo sapiens	M55 line with Dox-inducible MAPK14 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	MAPK14	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611542	A73	Homo sapiens	M55 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611543	A74	Homo sapiens	M55 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611544	A75	Homo sapiens	M55 line with Dox-inducible MCM7 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	MCM7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611545	A76	Homo sapiens	M55 line with Dox-inducible MCM7 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	MCM7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611546	A77	Homo sapiens	M55 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611547	A78	Homo sapiens	M55 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611548	A79	Homo sapiens	M55 line with Dox-inducible MTOR transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	MTOR	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611549	A80	Homo sapiens	M55 line with Dox-inducible MTOR transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	MTOR	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611550	A81	Homo sapiens	M55 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611551	A82	Homo sapiens	M55 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611552	A83	Homo sapiens	M55 line with Dox-inducible NOTCH1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	NOTCH1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611553	A84	Homo sapiens	M55 line with Dox-inducible NOTCH1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	NOTCH1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611554	A85	Homo sapiens	M55 line with Dox-inducible NPM1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	NPM1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611555	A86	Homo sapiens	M55 line with Dox-inducible NPM1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	NPM1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611556	A87	Homo sapiens	M55 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P13, Rep1	AG12657	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611557	A88	Homo sapiens	M55 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P13, Rep2	AG12657	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611558	A89	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611559	A90	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611560	A91	Homo sapiens	M55 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611561	A92	Homo sapiens	M55 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611562	A93	Homo sapiens	M55 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611563	A94	Homo sapiens	M55 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611564	A95	Homo sapiens	M55 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611565	A96	Homo sapiens	M55 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611566	A97	Homo sapiens	M55 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611567	A98	Homo sapiens	M55 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611568	A99	Homo sapiens	M55 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611569	A100	Homo sapiens	M55 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611570	A101	Homo sapiens	M55 line with Dox-inducible PLK1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PLK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611571	A102	Homo sapiens	M55 line with Dox-inducible PLK1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PLK1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611572	A103	Homo sapiens	M55 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611573	A104	Homo sapiens	M55 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611574	A105	Homo sapiens	M55 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611575	A106	Homo sapiens	M55 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611576	A107	Homo sapiens	M55 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611577	A108	Homo sapiens	M55 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611578	A109	Homo sapiens	M55 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611579	A110	Homo sapiens	M55 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611580	A111	Homo sapiens	M55 line with Dox-inducible PPP2CA transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP2CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611581	A112	Homo sapiens	M55 line with Dox-inducible PPP2CA transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP2CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611582	A113	Homo sapiens	M55 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611583	A114	Homo sapiens	M55 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611584	A115	Homo sapiens	M55 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611585	A116	Homo sapiens	M55 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611586	A117	Homo sapiens	M55 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611587	A118	Homo sapiens	M55 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611588	A119	Homo sapiens	M55 line with Dox-inducible PSMD4 transgene, Dox_1000ng/mL, P10, Rep1	AG12657	Fibroblast	PSMD4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611589	A120	Homo sapiens	M55 line with Dox-inducible PSMD4 transgene, Dox_1000ng/mL, P10, Rep2	AG12657	Fibroblast	PSMD4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611590	A121	Homo sapiens	M55 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611591	A122	Homo sapiens	M55 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611592	A123	Homo sapiens	M55 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611593	A124	Homo sapiens	M55 line with Dox-inducible RAD51 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RAD51	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611594	A125	Homo sapiens	M55 line with Dox-inducible RAD51 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RAD51	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611595	A126	Homo sapiens	M55 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611596	A127	Homo sapiens	M55 line with Dox-inducible RNASEL transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RNASEL	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611597	A128	Homo sapiens	M55 line with Dox-inducible RNASEL transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RNASEL	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611598	A129	Homo sapiens	M55 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611599	A130	Homo sapiens	M55 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611600	A131	Homo sapiens	M55 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611601	A132	Homo sapiens	M55 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611602	A133	Homo sapiens	M55 line with Dox-inducible RRM1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RRM1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611603	A134	Homo sapiens	M55 line with Dox-inducible RRM1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RRM1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611604	A135	Homo sapiens	M55 line with Dox-inducible RUVBL2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	RUVBL2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611605	A136	Homo sapiens	M55 line with Dox-inducible RUVBL2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	RUVBL2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611606	A137	Homo sapiens	M55 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611607	A138	Homo sapiens	M55 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611608	A139	Homo sapiens	M55 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611609	A140	Homo sapiens	M55 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611610	A141	Homo sapiens	M55 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611611	A142	Homo sapiens	M55 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611612	A143	Homo sapiens	M55 line with Dox-inducible SMARCA4 transgene, Dox_1000ng/mL, P11, Rep1	AG12657	Fibroblast	SMARCA4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611613	A144	Homo sapiens	M55 line with Dox-inducible SMARCA4 transgene, Dox_1000ng/mL, P11, Rep2	AG12657	Fibroblast	SMARCA4	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611614	A145	Homo sapiens	M55 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611615	A146	Homo sapiens	M55 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611616	A147	Homo sapiens	M55 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611617	A148	Homo sapiens	M55 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611618	A149	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611619	A150	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611620	A151	Homo sapiens	M55 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611621	A152	Homo sapiens	M55 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611622	A153	Homo sapiens	M55 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	TP53 (DN)	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611623	A154	Homo sapiens	M55 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	TP53 (DN)	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611624	A155	Homo sapiens	M55 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611625	A156	Homo sapiens	M55 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611626	A157	Homo sapiens	M55 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611627	A158	Homo sapiens	M55 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611628	A159	Homo sapiens	M55 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611629	A160	Homo sapiens	M55 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611630	A161	Homo sapiens	M55 line with Dox-inducible UBE2A transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBE2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611631	A162	Homo sapiens	M55 line with Dox-inducible UBE2A transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBE2A	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611632	A163	Homo sapiens	M55 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611633	A164	Homo sapiens	M55 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611634	A165	Homo sapiens	M55 line with Dox-inducible UBE2N transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBE2N	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611635	A166	Homo sapiens	M55 line with Dox-inducible UBE2N transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBE2N	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611636	A167	Homo sapiens	M55 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611637	A168	Homo sapiens	M55 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611638	A169	Homo sapiens	M55 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611639	A170	Homo sapiens	M55 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611640	A171	Homo sapiens	M55 line with Dox-inducible UBXN7 transgene, Dox_1000ng/mL, P13, Rep1	AG12657	Fibroblast	UBXN7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611641	A172	Homo sapiens	M55 line with Dox-inducible UBXN7 transgene, Dox_1000ng/mL, P13, Rep2	AG12657	Fibroblast	UBXN7	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611642	A173	Homo sapiens	M55 line with Dox-inducible VCP transgene, Dox_1000ng/mL, P13, Rep1	AG12657	Fibroblast	VCP	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611643	A174	Homo sapiens	M55 line with Dox-inducible VCP transgene, Dox_1000ng/mL, P13, Rep2	AG12657	Fibroblast	VCP	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611644	A175	Homo sapiens	M55 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611645	A176	Homo sapiens	M55 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611646	A177	Homo sapiens	M55 line with Dox-inducible XPO1 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	XPO1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611647	A178	Homo sapiens	M55 line with Dox-inducible XPO1 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	XPO1	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611648	A179	Homo sapiens	M55 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611649	A180	Homo sapiens	M55 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611650	A181	Homo sapiens	M55 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611651	A182	Homo sapiens	M55 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611652	A183	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611653	A184	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611654	A185	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P9, Rep1	AG12657	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611655	A186	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P9, Rep2	AG12657	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG12657
+GSM9611656	B1	Homo sapiens	M65 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611657	B2	Homo sapiens	M65 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611658	B3	Homo sapiens	M65 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611659	B4	Homo sapiens	M65 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611660	B5	Homo sapiens	M65 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611661	B6	Homo sapiens	M65 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611662	B7	Homo sapiens	M65 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P13, Rep1	AG06294A	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611663	B8	Homo sapiens	M65 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P13, Rep2	AG06294A	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611664	B9	Homo sapiens	M65 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611665	B10	Homo sapiens	M65 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611666	B11	Homo sapiens	M65 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611667	B12	Homo sapiens	M65 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611668	B13	Homo sapiens	M65 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611669	B14	Homo sapiens	M65 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611670	B15	Homo sapiens	M65 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611671	B16	Homo sapiens	M65 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611672	B17	Homo sapiens	M65 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611673	B18	Homo sapiens	M65 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611674	B19	Homo sapiens	M65 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611675	B20	Homo sapiens	M65 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611676	B21	Homo sapiens	M65 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611677	B22	Homo sapiens	M65 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611678	B23	Homo sapiens	M65 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P12, Rep1	AG06294A	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611679	B24	Homo sapiens	M65 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P12, Rep2	AG06294A	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611680	B25	Homo sapiens	M65 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611681	B26	Homo sapiens	M65 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611682	B27	Homo sapiens	M65 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611683	B28	Homo sapiens	M65 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611684	B29	Homo sapiens	M65 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611685	B30	Homo sapiens	M65 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611686	B31	Homo sapiens	M65 line with Dox-inducible LRRK2 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	LRRK2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611687	B32	Homo sapiens	M65 line with Dox-inducible LRRK2 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	LRRK2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611688	B33	Homo sapiens	M65 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611689	B34	Homo sapiens	M65 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611690	B35	Homo sapiens	M65 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611691	B36	Homo sapiens	M65 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611692	B37	Homo sapiens	M65 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611693	B38	Homo sapiens	M65 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611694	B39	Homo sapiens	M65 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611695	B40	Homo sapiens	M65 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611696	B41	Homo sapiens	M65 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	OSKM	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611697	B42	Homo sapiens	M65 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	OSKM	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611698	B43	Homo sapiens	M65 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611699	B44	Homo sapiens	M65 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611700	B45	Homo sapiens	M65 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611701	B46	Homo sapiens	M65 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611702	B47	Homo sapiens	M65 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611703	B48	Homo sapiens	M65 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611704	B49	Homo sapiens	M65 line with Dox-inducible PIK3C3 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	PIK3C3	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611705	B50	Homo sapiens	M65 line with Dox-inducible PIK3C3 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	PIK3C3	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611706	B51	Homo sapiens	M65 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611707	B52	Homo sapiens	M65 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611708	B53	Homo sapiens	M65 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611709	B54	Homo sapiens	M65 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611710	B55	Homo sapiens	M65 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611711	B56	Homo sapiens	M65 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611712	B57	Homo sapiens	M65 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611713	B58	Homo sapiens	M65 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611714	B59	Homo sapiens	M65 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611715	B60	Homo sapiens	M65 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611716	B61	Homo sapiens	M65 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611717	B62	Homo sapiens	M65 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611718	B63	Homo sapiens	M65 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611719	B64	Homo sapiens	M65 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611720	B65	Homo sapiens	M65 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611721	B66	Homo sapiens	M65 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611722	B67	Homo sapiens	M65 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611723	B68	Homo sapiens	M65 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611724	B69	Homo sapiens	M65 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611725	B70	Homo sapiens	M65 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611726	B71	Homo sapiens	M65 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611727	B72	Homo sapiens	M65 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611728	B73	Homo sapiens	M65 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611729	B74	Homo sapiens	M65 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611730	B75	Homo sapiens	M65 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611731	B76	Homo sapiens	M65 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611732	B77	Homo sapiens	M65 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611733	B78	Homo sapiens	M65 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611734	B79	Homo sapiens	M65 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611735	B80	Homo sapiens	M65 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611736	B81	Homo sapiens	M65 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611737	B82	Homo sapiens	M65 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611738	B83	Homo sapiens	M65 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611739	B84	Homo sapiens	M65 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611740	B85	Homo sapiens	M65 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611741	B86	Homo sapiens	M65 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611742	B87	Homo sapiens	M65 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611743	B88	Homo sapiens	M65 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611744	B89	Homo sapiens	M65 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	TP53 (DN)	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611745	B90	Homo sapiens	M65 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	TP53 (DN)	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611746	B91	Homo sapiens	M65 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611747	B92	Homo sapiens	M65 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611748	B93	Homo sapiens	M65 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611749	B94	Homo sapiens	M65 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611750	B95	Homo sapiens	M65 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611751	B96	Homo sapiens	M65 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611752	B97	Homo sapiens	M65 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611753	B98	Homo sapiens	M65 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611754	B99	Homo sapiens	M65 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611755	B100	Homo sapiens	M65 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611756	B101	Homo sapiens	M65 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P9, Rep1	AG06294A	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611757	B102	Homo sapiens	M65 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P9, Rep2	AG06294A	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611758	B103	Homo sapiens	M65 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611759	B104	Homo sapiens	M65 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611760	B105	Homo sapiens	M65 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611761	B106	Homo sapiens	M65 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611762	B107	Homo sapiens	M65 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611763	B108	Homo sapiens	M65 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611764	B109	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P5, Rep1	AG06294A	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611765	B110	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P5, Rep2	AG06294A	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG06294A
+GSM9611766	C1	Homo sapiens	M79 line with Dox-inducible ACTG1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	ACTG1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611767	C2	Homo sapiens	M79 line with Dox-inducible ACTG1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	ACTG1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611768	C3	Homo sapiens	M79 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611769	C4	Homo sapiens	M79 line with Dox-inducible ACTL6A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	ACTL6A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611770	C5	Homo sapiens	M79 line with Dox-inducible AKT1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	AKT1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611771	C6	Homo sapiens	M79 line with Dox-inducible AKT1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	AKT1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611772	C7	Homo sapiens	M79 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611773	C8	Homo sapiens	M79 line with Dox-inducible ATG5 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	ATG5	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611774	C9	Homo sapiens	M79 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611775	C10	Homo sapiens	M79 line with Dox-inducible CCNA2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CCNA2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611776	C11	Homo sapiens	M79 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611777	C12	Homo sapiens	M79 line with Dox-inducible CCNB1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CCNB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611778	C13	Homo sapiens	M79 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611779	C14	Homo sapiens	M79 line with Dox-inducible CDC20 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDC20	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611780	C15	Homo sapiens	M79 line with Dox-inducible CDC34 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDC34	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611781	C16	Homo sapiens	M79 line with Dox-inducible CDC34 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDC34	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611782	C17	Homo sapiens	M79 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611783	C18	Homo sapiens	M79 line with Dox-inducible CDK1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611784	C19	Homo sapiens	M79 line with Dox-inducible CDK2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611785	C20	Homo sapiens	M79 line with Dox-inducible CDK2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611786	C21	Homo sapiens	M79 line with Dox-inducible CDK4 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDK4	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611787	C22	Homo sapiens	M79 line with Dox-inducible CDK4 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDK4	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611788	C23	Homo sapiens	M79 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611789	C24	Homo sapiens	M79 line with Dox-inducible CDKN2A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CDKN2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611790	C25	Homo sapiens	M79 line with Dox-inducible CHEK1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CHEK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611791	C26	Homo sapiens	M79 line with Dox-inducible CHEK1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CHEK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611792	C27	Homo sapiens	M79 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611793	C28	Homo sapiens	M79 line with Dox-inducible CHEK2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CHEK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611794	C29	Homo sapiens	M79 line with Dox-inducible CTNNB1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CTNNB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611795	C30	Homo sapiens	M79 line with Dox-inducible CTNNB1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CTNNB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611796	C31	Homo sapiens	M79 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611797	C32	Homo sapiens	M79 line with Dox-inducible CXCR2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CXCR2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611798	C33	Homo sapiens	M79 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611799	C34	Homo sapiens	M79 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611800	C35	Homo sapiens	M79 line with Dox-inducible DDX3X transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	DDX3X	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611801	C36	Homo sapiens	M79 line with Dox-inducible DDX3X transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	DDX3X	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611802	C37	Homo sapiens	M79 line with Dox-inducible DICER1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	DICER1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611803	C38	Homo sapiens	M79 line with Dox-inducible DICER1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	DICER1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611804	C39	Homo sapiens	M79 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611805	C40	Homo sapiens	M79 line with Dox-inducible EEF2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	EEF2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611806	C41	Homo sapiens	M79 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611807	C42	Homo sapiens	M79 line with Dox-inducible ESR1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	ESR1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611808	C43	Homo sapiens	M79 line with Dox-inducible FAU transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	FAU	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611809	C44	Homo sapiens	M79 line with Dox-inducible FAU transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	FAU	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611810	C45	Homo sapiens	M79 line with Dox-inducible GART transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	GART	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611811	C46	Homo sapiens	M79 line with Dox-inducible GART transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	GART	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611812	C47	Homo sapiens	M79 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611813	C48	Homo sapiens	M79 line with Dox-inducible GSK3B transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	GSK3B	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611814	C49	Homo sapiens	M79 line with Dox-inducible HDAC1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HDAC1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611815	C50	Homo sapiens	M79 line with Dox-inducible HDAC1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HDAC1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611816	C51	Homo sapiens	M79 line with Dox-inducible HDAC6 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HDAC6	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611817	C52	Homo sapiens	M79 line with Dox-inducible HDAC6 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HDAC6	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611818	C53	Homo sapiens	M79 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611819	C54	Homo sapiens	M79 line with Dox-inducible HES1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HES1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611820	C55	Homo sapiens	M79 line with Dox-inducible HNRNPA2B1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HNRNPA2B1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611821	C56	Homo sapiens	M79 line with Dox-inducible HNRNPA2B1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HNRNPA2B1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611822	C57	Homo sapiens	M79 line with Dox-inducible HSP90AB1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HSP90AB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611823	C58	Homo sapiens	M79 line with Dox-inducible HSP90AB1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HSP90AB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611824	C59	Homo sapiens	M79 line with Dox-inducible HSP90B1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HSP90B1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611825	C60	Homo sapiens	M79 line with Dox-inducible HSP90B1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HSP90B1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611826	C61	Homo sapiens	M79 line with Dox-inducible HSPA5 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HSPA5	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611827	C62	Homo sapiens	M79 line with Dox-inducible HSPA5 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HSPA5	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611828	C63	Homo sapiens	M79 line with Dox-inducible HSPA8 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HSPA8	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611829	C64	Homo sapiens	M79 line with Dox-inducible HSPA8 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HSPA8	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611830	C65	Homo sapiens	M79 line with Dox-inducible HSPD1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	HSPD1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611831	C66	Homo sapiens	M79 line with Dox-inducible HSPD1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	HSPD1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611832	C67	Homo sapiens	M79 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611833	C68	Homo sapiens	M79 line with Dox-inducible ISG15 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	ISG15	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611834	C69	Homo sapiens	M79 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611835	C70	Homo sapiens	M79 line with Dox-inducible KAT7 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	KAT7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611836	C71	Homo sapiens	M79 line with Dox-inducible KDM6A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	KDM6A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611837	C72	Homo sapiens	M79 line with Dox-inducible KDM6A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	KDM6A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611838	C73	Homo sapiens	M79 line with Dox-inducible LRRK2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	LRRK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611839	C74	Homo sapiens	M79 line with Dox-inducible LRRK2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	LRRK2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611840	C75	Homo sapiens	M79 line with Dox-inducible MAPK14 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	MAPK14	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611841	C76	Homo sapiens	M79 line with Dox-inducible MAPK14 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	MAPK14	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611842	C77	Homo sapiens	M79 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611843	C78	Homo sapiens	M79 line with Dox-inducible MAPK7 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	MAPK7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611844	C79	Homo sapiens	M79 line with Dox-inducible MCM7 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	MCM7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611845	C80	Homo sapiens	M79 line with Dox-inducible MCM7 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	MCM7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611846	C81	Homo sapiens	M79 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611847	C82	Homo sapiens	M79 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611848	C83	Homo sapiens	M79 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611849	C84	Homo sapiens	M79 line with Dox-inducible NFKB1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	NFKB1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611850	C85	Homo sapiens	M79 line with Dox-inducible NOTCH1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	NOTCH1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611851	C86	Homo sapiens	M79 line with Dox-inducible NOTCH1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	NOTCH1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611852	C87	Homo sapiens	M79 line with Dox-inducible NPM1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	NPM1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611853	C88	Homo sapiens	M79 line with Dox-inducible NPM1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	NPM1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611854	C89	Homo sapiens	M79 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611855	C90	Homo sapiens	M79 line with Dox-inducible OGT transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	OGT	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611856	C91	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SOX2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611857	C92	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SOX2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611858	C93	Homo sapiens	M79 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611859	C94	Homo sapiens	M79 line with Dox-inducible P4HB transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	P4HB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611860	C95	Homo sapiens	M79 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611861	C96	Homo sapiens	M79 line with Dox-inducible PARK7 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PARK7	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611862	C97	Homo sapiens	M79 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611863	C98	Homo sapiens	M79 line with Dox-inducible PIK3C2A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PIK3C2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611864	C99	Homo sapiens	M79 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611865	C100	Homo sapiens	M79 line with Dox-inducible PIK3CA transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PIK3CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611866	C101	Homo sapiens	M79 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611867	C102	Homo sapiens	M79 line with Dox-inducible PKM transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PKM	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611868	C103	Homo sapiens	M79 line with Dox-inducible PLK1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PLK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611869	C104	Homo sapiens	M79 line with Dox-inducible PLK1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PLK1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611870	C105	Homo sapiens	M79 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611871	C106	Homo sapiens	M79 line with Dox-inducible PPIA transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPIA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611872	C107	Homo sapiens	M79 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611873	C108	Homo sapiens	M79 line with Dox-inducible PPP1CA transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP1CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611874	C109	Homo sapiens	M79 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611875	C110	Homo sapiens	M79 line with Dox-inducible PPP1CB transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP1CB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611876	C111	Homo sapiens	M79 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611877	C112	Homo sapiens	M79 line with Dox-inducible PPP1CC transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP1CC	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611878	C113	Homo sapiens	M79 line with Dox-inducible PPP2CA transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP2CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611879	C114	Homo sapiens	M79 line with Dox-inducible PPP2CA transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP2CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611880	C115	Homo sapiens	M79 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611881	C116	Homo sapiens	M79 line with Dox-inducible PPP3CA transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP3CA	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611882	C117	Homo sapiens	M79 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611883	C118	Homo sapiens	M79 line with Dox-inducible PPP4C transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP4C	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611884	C119	Homo sapiens	M79 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611885	C120	Homo sapiens	M79 line with Dox-inducible PSMC6 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PSMC6	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611886	C121	Homo sapiens	M79 line with Dox-inducible PSMD4 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PSMD4	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611887	C122	Homo sapiens	M79 line with Dox-inducible PSMD4 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PSMD4	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611888	C123	Homo sapiens	M79 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611889	C124	Homo sapiens	M79 line with Dox-inducible PTEN transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	PTEN	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611890	C125	Homo sapiens	M79 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611891	C126	Homo sapiens	M79 line with Dox-inducible RAD23B transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RAD23B	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611892	C127	Homo sapiens	M79 line with Dox-inducible RAD51 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RAD51	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611893	C128	Homo sapiens	M79 line with Dox-inducible RAD51 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RAD51	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611894	C129	Homo sapiens	M79 line with Dox-inducible RNASEL transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RNASEL	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611895	C130	Homo sapiens	M79 line with Dox-inducible RNASEL transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RNASEL	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611896	C131	Homo sapiens	M79 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611897	C132	Homo sapiens	M79 line with Dox-inducible RPLP0 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RPLP0	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611898	C133	Homo sapiens	M79 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611899	C134	Homo sapiens	M79 line with Dox-inducible RPS27A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RPS27A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611900	C135	Homo sapiens	M79 line with Dox-inducible RRM1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RRM1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611901	C136	Homo sapiens	M79 line with Dox-inducible RRM1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RRM1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611902	C137	Homo sapiens	M79 line with Dox-inducible RUVBL2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	RUVBL2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611903	C138	Homo sapiens	M79 line with Dox-inducible RUVBL2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	RUVBL2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611904	C139	Homo sapiens	M79 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611905	C140	Homo sapiens	M79 line with Dox-inducible SIRT1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SIRT1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611906	C141	Homo sapiens	M79 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611907	C142	Homo sapiens	M79 line with Dox-inducible SLC2A10 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SLC2A10	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611908	C143	Homo sapiens	M79 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611909	C144	Homo sapiens	M79 line with Dox-inducible SLC2A13 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SLC2A13	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611910	C145	Homo sapiens	M79 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611911	C146	Homo sapiens	M79 line with Dox-inducible SOD1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SOD1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611912	C147	Homo sapiens	M79 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611913	C148	Homo sapiens	M79 line with Dox-inducible SOD2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SOD2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611914	C149	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611915	C150	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611916	C151	Homo sapiens	M79 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611917	C152	Homo sapiens	M79 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611918	C153	Homo sapiens	M79 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	TP53	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611919	C154	Homo sapiens	M79 line with Dox-inducible TP53 (DN) transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	TP53	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611920	C155	Homo sapiens	M79 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611921	C156	Homo sapiens	M79 line with Dox-inducible TXN transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	TXN	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611922	C157	Homo sapiens	M79 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611923	C158	Homo sapiens	M79 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611924	C159	Homo sapiens	M79 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611925	C160	Homo sapiens	M79 line with Dox-inducible UBB transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611926	C161	Homo sapiens	M79 line with Dox-inducible UBE2A transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBE2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611927	C162	Homo sapiens	M79 line with Dox-inducible UBE2A transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBE2A	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611928	C163	Homo sapiens	M79 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611929	C164	Homo sapiens	M79 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611930	C165	Homo sapiens	M79 line with Dox-inducible UBE2N transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBE2N	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611931	C166	Homo sapiens	M79 line with Dox-inducible UBE2N transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBE2N	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611932	C167	Homo sapiens	M79 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611933	C168	Homo sapiens	M79 line with Dox-inducible UBE2S transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBE2S	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611934	C169	Homo sapiens	M79 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611935	C170	Homo sapiens	M79 line with Dox-inducible UBQLN1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	UBQLN1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611936	C171	Homo sapiens	M79 line with Dox-inducible VCP transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	VCP	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611937	C172	Homo sapiens	M79 line with Dox-inducible VCP transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	VCP	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611938	C173	Homo sapiens	M79 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611939	C174	Homo sapiens	M79 line with Dox-inducible WDTC1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	WDTC1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611940	C175	Homo sapiens	M79 line with Dox-inducible XPO1 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	XPO1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611941	C176	Homo sapiens	M79 line with Dox-inducible XPO1 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	XPO1	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611942	C177	Homo sapiens	M79 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611943	C178	Homo sapiens	M79 line with Dox-inducible YWHAB transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	YWHAB	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611944	C179	Homo sapiens	M79 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611945	C180	Homo sapiens	M79 line with Dox-inducible YWHAQ transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	YWHAQ	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611946	C181	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611947	C182	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611948	C183	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P10, Rep1	AG16359	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611949	C184	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P10, Rep2	AG16359	Fibroblast	WT	Dox_1000ng/mL, 3days	LIB052667	AG16359
+GSM9611950	S57	Homo sapiens	M65 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611951	S58	Homo sapiens	M65 line with Dox-inducible CYCS transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	CYCS	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611952	S59	Homo sapiens	M65 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P10, Rep1	AG06294A	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611953	S60	Homo sapiens	M65 line with Dox-inducible UBE2I transgene, Dox_1000ng/mL, P10, Rep2	AG06294A	Fibroblast	UBE2I	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611954	S65	Homo sapiens	M65 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P10, Rep1, redo	AG06294A	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611955	S72	Homo sapiens	M65 line with Dox-inducible MDM2 transgene, Dox_1000ng/mL, P10, Rep1, redo	AG06294A	Fibroblast	MDM2	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611956	S73	Homo sapiens	M65 line with Dox-inducible UBA52 transgene, Dox_1000ng/mL, P10, Rep2, redo	AG06294A	Fibroblast	UBA52	Dox_1000ng/mL, 3days	LIB053449	AG06294A
+GSM9611957	S74	Homo sapiens	M55 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P10, Rep1	AG12657	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611958	S75	Homo sapiens	M55 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P10, Rep2	AG12657	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611959	S76	Homo sapiens	M55 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P10, Rep1	AG12657	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611960	S77	Homo sapiens	M55 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P10, Rep2	AG12657	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611961	S78	Homo sapiens	M55 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P10, Rep1	AG12657	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611962	S79	Homo sapiens	M55 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P10, Rep2	AG12657	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611963	S80	Homo sapiens	M55 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P10, Rep1	AG12657	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611964	S81	Homo sapiens	M55 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P10, Rep2	AG12657	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611965	S82	Homo sapiens	M55 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P11, Rep1	AG12657	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611966	S83	Homo sapiens	M55 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P11, Rep2	AG12657	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611967	S84	Homo sapiens	M55 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P11, Rep1	AG12657	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611968	S85	Homo sapiens	M55 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P11, Rep2	AG12657	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611969	S86	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P11, Rep1	AG12657	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611970	S87	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P11, Rep2	AG12657	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611971	S88	Homo sapiens	M55 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P11, Rep1	AG12657	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611972	S89	Homo sapiens	M55 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P11, Rep2	AG12657	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611973	S90	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P11, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611974	S91	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P11, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG12657
+GSM9611975	S92	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep1	AG12657	Fibroblast	WT	NT	LIB053907	AG12657
+GSM9611976	S93	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep2	AG12657	Fibroblast	WT	NT	LIB053907	AG12657
+GSM9611978	S94	Homo sapiens	M65 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P8, Rep1	AG06294A	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611980	S95	Homo sapiens	M65 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P8, Rep2	AG06294A	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611982	S96	Homo sapiens	M65 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P8, Rep1	AG06294A	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611984	S97	Homo sapiens	M65 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P8, Rep2	AG06294A	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611987	S98	Homo sapiens	M65 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P8, Rep1	AG06294A	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611989	S99	Homo sapiens	M65 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P8, Rep2	AG06294A	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611991	S100	Homo sapiens	M65 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P8, Rep1	AG06294A	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611993	S101	Homo sapiens	M65 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P8, Rep2	AG06294A	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611994	S102	Homo sapiens	M65 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P9, Rep1	AG06294A	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611995	S103	Homo sapiens	M65 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P9, Rep2	AG06294A	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611996	S104	Homo sapiens	M65 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P9, Rep1	AG06294A	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611997	S105	Homo sapiens	M65 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P9, Rep2	AG06294A	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611998	S106	Homo sapiens	M65 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P9, Rep1	AG06294A	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9611999	S107	Homo sapiens	M65 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P9, Rep2	AG06294A	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9612000	S108	Homo sapiens	M65 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P9, Rep1	AG06294A	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9612001	S109	Homo sapiens	M65 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P9, Rep2	AG06294A	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9612002	S110	Homo sapiens	M65 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P9, Rep1	AG06294A	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9612003	S111	Homo sapiens	M65 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P9, Rep2	AG06294A	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG06294A
+GSM9612004	S112	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_0ng/mL, P7, Rep1	AG06294A	Fibroblast	WT	NT	LIB053907	AG06294A
+GSM9612005	S113	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_0ng/mL, P7, Rep2	AG06294A	Fibroblast	WT	NT	LIB053907	AG06294A
+GSM9612006	S114	Homo sapiens	M79 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612007	S115	Homo sapiens	M79 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612008	S116	Homo sapiens	M79 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612009	S117	Homo sapiens	M79 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612010	S118	Homo sapiens	M79 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612011	S119	Homo sapiens	M79 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612012	S120	Homo sapiens	M79 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612013	S121	Homo sapiens	M79 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612014	S122	Homo sapiens	M79 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P15, Rep1	AG16359	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612015	S123	Homo sapiens	M79 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P15, Rep2	AG16359	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612016	S124	Homo sapiens	M79 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612017	S125	Homo sapiens	M79 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612018	S126	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612019	S127	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612020	S128	Homo sapiens	M79 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612021	S129	Homo sapiens	M79 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612022	S130	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P13, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612023	S131	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P13, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB053907	AG16359
+GSM9612024	S132	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep1	AG16359	Fibroblast	WT	NT	LIB053907	AG16359
+GSM9612025	S133	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep2	AG16359	Fibroblast	WT	NT	LIB053907	AG16359
+GSM9612026	S210	Homo sapiens	M67 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612027	S211	Homo sapiens	M67 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612028	S212	Homo sapiens	M67 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612029	S213	Homo sapiens	M67 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612030	S214	Homo sapiens	M67 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612031	S215	Homo sapiens	M67 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612032	S216	Homo sapiens	M67 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612033	S217	Homo sapiens	M67 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612034	S218	Homo sapiens	M67 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612035	S219	Homo sapiens	M67 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612036	S220	Homo sapiens	M67 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612037	S221	Homo sapiens	M67 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612038	S222	Homo sapiens	M67 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612039	S223	Homo sapiens	M67 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612040	S224	Homo sapiens	M67 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612041	S225	Homo sapiens	M67 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612042	S226	Homo sapiens	M67 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612043	S227	Homo sapiens	M67 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612044	S228	Homo sapiens	M67 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P8, Rep1	AG09697	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612045	S229	Homo sapiens	M67 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P8, Rep2	AG09697	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG09697
+GSM9612046	S230	Homo sapiens	M67 line with Dox-inducible NTg transgene, Dox_0ng/mL, P5, Rep1	AG09697	Fibroblast	WT	NT	LIB054839	AG09697
+GSM9612047	S231	Homo sapiens	M67 line with Dox-inducible NTg transgene, Dox_0ng/mL, P5, Rep2	AG09697	Fibroblast	WT	NT	LIB054839	AG09697
+GSM9612048	S232	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep3	AG12657	Fibroblast	WT	NT	LIB054839	AG12657
+GSM9612049	S233	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep4	AG12657	Fibroblast	WT	NT	LIB054839	AG12657
+GSM9612050	S234	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep3	AG16359	Fibroblast	WT	NT	LIB054839	AG16359
+GSM9612051	S235	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_0ng/mL, P9, Rep4	AG16359	Fibroblast	WT	NT	LIB054839	AG16359
+GSM9612052	S236	Homo sapiens	M68 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612053	S237	Homo sapiens	M68 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612054	S238	Homo sapiens	M68 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612055	S239	Homo sapiens	M68 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612056	S240	Homo sapiens	M68 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612057	S241	Homo sapiens	M68 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612058	S242	Homo sapiens	M68 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612059	S243	Homo sapiens	M68 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612060	S244	Homo sapiens	M68 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612061	S245	Homo sapiens	M68 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612062	S246	Homo sapiens	M68 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612063	S247	Homo sapiens	M68 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612064	S248	Homo sapiens	M68 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612065	S249	Homo sapiens	M68 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612066	S250	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612067	S251	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612068	S252	Homo sapiens	M68 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612069	S253	Homo sapiens	M68 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612070	S254	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P12, Rep1	AG13369	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612071	S255	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P12, Rep2	AG13369	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612072	S256	Homo sapiens	M68 line with Dox-inducible NTg transgene, Dox_2000ng/mL, P9, Rep1	AG13369	Fibroblast	NTg	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612073	S257	Homo sapiens	M68 line with Dox-inducible NTg transgene, Dox_2000ng/mL, P9, Rep2	AG13369	Fibroblast	NTg	Dox_2000ng/mL, 3days	LIB054839	AG13369
+GSM9612074	S258	Homo sapiens	M69 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612075	S259	Homo sapiens	M69 line with Dox-inducible HDAC1 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	HDAC1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612076	S260	Homo sapiens	M69 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612077	S261	Homo sapiens	M69 line with Dox-inducible OGT transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	OGT	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612078	S262	Homo sapiens	M69 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612079	S263	Homo sapiens	M69 line with Dox-inducible OSKM transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	OSKM	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612080	S264	Homo sapiens	M69 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612081	S265	Homo sapiens	M69 line with Dox-inducible PPP1CB transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	PPP1CB	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612082	S266	Homo sapiens	M69 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612083	S267	Homo sapiens	M69 line with Dox-inducible RNASEL transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	RNASEL	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612084	S268	Homo sapiens	M69 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612085	S269	Homo sapiens	M69 line with Dox-inducible SIRT1 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	SIRT1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612086	S270	Homo sapiens	M69 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612087	S271	Homo sapiens	M69 line with Dox-inducible SLC2A13 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	SLC2A13	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612088	S272	Homo sapiens	M69 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612089	S273	Homo sapiens	M69 line with Dox-inducible SRSF1 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	SRSF1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612090	S274	Homo sapiens	M69 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612091	S275	Homo sapiens	M69 line with Dox-inducible WDTC1 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	WDTC1	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612092	S276	Homo sapiens	M69 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P12, Rep1	AG12587	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612093	S277	Homo sapiens	M69 line with Dox-inducible mTagBFP2 transgene, Dox_2000ng/mL, P12, Rep2	AG12587	Fibroblast	mTagBFP2	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612094	S278	Homo sapiens	M69 line with Dox-inducible NTg transgene, Dox_2000ng/mL, P9, Rep1	AG12587	Fibroblast	WT	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612095	S279	Homo sapiens	M69 line with Dox-inducible NTg transgene, Dox_2000ng/mL, P9, Rep2	AG12587	Fibroblast	WT	Dox_2000ng/mL, 3days	LIB054839	AG12587
+GSM9612096	S280	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_0ng/mL, P7, Rep3	AG06294A	Fibroblast	WT	NT	LIB054839	AG06294A
+GSM9612097	S281	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_0ng/mL, P7, Rep4	AG06294A	Fibroblast	WT	NT	LIB054839	AG06294A
+GSM9612098	S282	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P11, Rep1	AG06294A	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB054839	AG06294A
+GSM9612099	S283	Homo sapiens	M65 line with Dox-inducible SUMO1 transgene, Dox_1000ng/mL, P11, Rep2	AG06294A	Fibroblast	SUMO1	Dox_1000ng/mL, 3days	LIB054839	AG06294A
+GSM9612100	S284	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P9, Rep3	AG12657	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG12657
+GSM9612101	S285	Homo sapiens	M55 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P9, Rep4	AG12657	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG12657
+GSM9612102	S286	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P5, Rep3	AG06294A	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG06294A
+GSM9612103	S287	Homo sapiens	M65 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P5, Rep4	AG06294A	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG06294A
+GSM9612104	S288	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P10, Rep3	AG16359	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG16359
+GSM9612105	S289	Homo sapiens	M79 line with Dox-inducible NTg transgene, Dox_1000ng/mL, P10, Rep4	AG16359	Fibroblast	NTg	Dox_1000ng/mL, 3days	LIB054839	AG16359
+GSM9612106	S290	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 1d-ON, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612107	S291	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 1d-ON, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612108	S292	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612109	S293	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612110	S294	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 1d-ON, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612111	S295	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 1d-ON, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612112	S296	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612113	S297	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612114	S298	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 3d-ON/16d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG12657
+GSM9612115	S299	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 3d-ON/16d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG12657
+GSM9612116	S300	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 3d-ON/8d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG12657
+GSM9612117	S301	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 3d-ON/8d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG12657
+GSM9612118	S302	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 3d-ON/16d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG12657
+GSM9612119	S303	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 3d-ON/16d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG12657
+GSM9612120	S304	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 3d-ON/8d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG12657
+GSM9612121	S305	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 3d-ON/8d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG12657
+GSM9612122	S306	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612123	S307	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612124	S308	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 2d-ON, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612125	S309	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 2d-ON, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612126	S310	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612127	S311	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612128	S312	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 2d-ON, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612129	S313	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 2d-ON, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612130	S314	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 1d-ON, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612131	S315	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 1d-ON, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612132	S316	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612133	S317	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612134	S318	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 1d-ON, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612135	S319	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 1d-ON, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON	LIB058979	AG12657
+GSM9612136	S320	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612137	S321	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 1d-ON/8d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG12657
+GSM9612138	S322	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612139	S323	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612140	S324	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 2d-ON/16d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG16359
+GSM9612141	S325	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 2d-ON/16d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG16359
+GSM9612142	S326	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612143	S327	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612144	S328	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 2d-ON/16d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG16359
+GSM9612145	S329	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 2d-ON/16d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG16359
+GSM9612146	S330	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612147	S331	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612148	S332	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 2d-ON, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612149	S333	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 2d-ON, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612150	S334	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612151	S335	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 1d-ON/16d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG16359
+GSM9612152	S336	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 2d-ON, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612153	S337	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 2d-ON, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON	LIB058979	AG16359
+GSM9612154	S338	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612155	S339	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612156	S340	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 2d-ON, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612157	S341	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 2d-ON, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612158	S342	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612159	S343	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 1d-ON/16d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/16d-OFF	LIB058979	AG12657
+GSM9612160	S344	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 2d-ON, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612161	S345	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 2d-ON, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON	LIB058979	AG12657
+GSM9612162	S346	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612163	S347	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612164	S348	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 2d-ON/16d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG12657
+GSM9612165	S349	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 2d-ON/16d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG12657
+GSM9612166	S350	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612167	S351	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612168	S352	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 2d-ON/16d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG12657
+GSM9612169	S353	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 2d-ON/16d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 2d-ON/16d-OFF	LIB058979	AG12657
+GSM9612170	S354	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612171	S355	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 2d-ON/8d-OFF, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG12657
+GSM9612172	S356	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 3d-ON, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612173	S357	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P12, 3d-ON, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612174	S358	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612175	S359	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P14, 2d-ON/8d-OFF, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 2d-ON/8d-OFF	LIB058979	AG16359
+GSM9612176	S360	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 3d-ON, Rep1	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612177	S361	Homo sapiens	M79 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P13, 3d-ON, Rep2	AG16359	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612178	S362	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 3d-ON, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612179	S363	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P12, 3d-ON, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612180	S364	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 3d-ON, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612181	S365	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P12, 3d-ON, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB058979	AG12657
+GSM9612182	S366	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 3d-ON/16d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG16359
+GSM9612183	S367	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P15, 3d-ON/16d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG16359
+GSM9612184	S368	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 3d-ON/16d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG16359
+GSM9612185	S369	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P15, 3d-ON/16d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/16d-OFF	LIB058979	AG16359
+GSM9612186	S370	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 1d-ON, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612187	S371	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 1d-ON, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612188	S372	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612189	S373	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612190	S374	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 1d-ON, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612191	S375	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 1d-ON, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON	LIB058979	AG16359
+GSM9612192	S376	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612193	S377	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 1d-ON/8d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 1d-ON/8d-OFF	LIB058979	AG16359
+GSM9612194	S378	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 3d-ON, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612195	S379	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P13, 3d-ON, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612196	S380	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 3d-ON/8d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG16359
+GSM9612197	S381	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P14, 3d-ON/8d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG16359
+GSM9612198	S382	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 3d-ON, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612199	S383	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P13, 3d-ON, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB058979	AG16359
+GSM9612200	S384	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 3d-ON/8d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG16359
+GSM9612201	S385	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P14, 3d-ON/8d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON/8d-OFF	LIB058979	AG16359
+GSM9612202	S386	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612203	S387	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612204	S388	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612205	S389	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612206	S390	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612207	S391	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612208	S392	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612209	S393	Homo sapiens	M55 line with Dox-inducible OSKM transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG12657	Fibroblast	OSKM	Dox_1000ng/mL, 3d-ON	LIB092645	AG12657
+GSM9612210	S394	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612211	S395	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612212	S396	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612213	S397	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612214	S398	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612215	S399	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612216	S400	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612217	S401	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG13369
+GSM9612218	S402	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612219	S403	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612220	S404	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612221	S405	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612222	S406	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612223	S407	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612224	S408	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep3	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612225	S409	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 3d-ON, Rep4	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 3d-ON	LIB092645	AG16359
+GSM9612226	S410	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG12657
+GSM9612227	S411	Homo sapiens	M55 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG12657	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG12657
+GSM9612228	S412	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG12657
+GSM9612229	S413	Homo sapiens	M55 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG12657	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG12657
+GSM9612230	S414	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG13369
+GSM9612231	S415	Homo sapiens	M68 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG13369	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG13369
+GSM9612232	S416	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG13369
+GSM9612233	S417	Homo sapiens	M68 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG13369	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG13369
+GSM9612234	S418	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG16359
+GSM9612235	S419	Homo sapiens	M79 line with Dox-inducible mTagBFP2 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG16359	Fibroblast	mTagBFP2	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG16359
+GSM9612236	S420	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep1	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG16359
+GSM9612237	S421	Homo sapiens	M79 line with Dox-inducible SRSF1 transgene, Dox_1000ng/mL, P11, 5d-ON/2d-OFF, Rep2	AG16359	Fibroblast	SRSF1	Dox_1000ng/mL, 5d-ON/2d-OFF	LIB092645	AG16359
+GSM9612238	S426	Mus musculus	Brain from systemic AAV8-GFP, Dox_200mg/kg, Mouse#5			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612239	S427	Mus musculus	Heart from systemic AAV8-GFP, Dox_200mg/kg, Mouse#5			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612240	S428	Mus musculus	Liver from systemic AAV8-GFP, Dox_200mg/kg, Mouse#5			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612241	S429	Mus musculus	Spleen from systemic AAV8-GFP, Dox_200mg/kg, Mouse#5			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612242	S430	Mus musculus	Brain from systemic AAV8-GFP, Dox_200mg/kg, Mouse#7			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612243	S431	Mus musculus	Heart from systemic AAV8-GFP, Dox_200mg/kg, Mouse#7			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612244	S432	Mus musculus	Liver from systemic AAV8-GFP, Dox_200mg/kg, Mouse#7			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612245	S433	Mus musculus	Spleen from systemic AAV8-GFP, Dox_200mg/kg, Mouse#7			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612246	S434	Mus musculus	Brain from systemic AAV8-GFP, Dox_200mg/kg, Mouse#8			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612247	S435	Mus musculus	Heart from systemic AAV8-GFP, Dox_200mg/kg, Mouse#8			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612248	S436	Mus musculus	Liver from systemic AAV8-GFP, Dox_200mg/kg, Mouse#8			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612249	S437	Mus musculus	Spleen from systemic AAV8-GFP, Dox_200mg/kg, Mouse#8			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612250	S438	Mus musculus	Brain from systemic AAV8-GFP, Dox_200mg/kg, Mouse#9			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612251	S439	Mus musculus	Heart from systemic AAV8-GFP, Dox_200mg/kg, Mouse#9			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612252	S440	Mus musculus	Liver from systemic AAV8-GFP, Dox_200mg/kg, Mouse#9			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612253	S441	Mus musculus	Spleen from systemic AAV8-GFP, Dox_200mg/kg, Mouse#9			GFP	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612254	S443	Mus musculus	Brain from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#1			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612255	S444	Mus musculus	Heart from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#1			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612256	S445	Mus musculus	Liver from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#1			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612257	S446	Mus musculus	Spleen from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#1			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612258	S451	Mus musculus	Brain from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#10			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612259	S452	Mus musculus	Heart from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#10			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612260	S453	Mus musculus	Liver from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#10			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612261	S454	Mus musculus	Spleen from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#10			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612262	S455	Mus musculus	Brain from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#15			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612263	S456	Mus musculus	Heart from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#15			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612264	S457	Mus musculus	Liver from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#15			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612265	S458	Mus musculus	Spleen from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#15			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen
+GSM9612266	S459	Mus musculus	Brain from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#19			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Brain
+GSM9612267	S460	Mus musculus	Heart from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#19			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Heart
+GSM9612268	S461	Mus musculus	Liver from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#19			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Liver
+GSM9612269	S462	Mus musculus	Spleen from systemic AAV8-SRSF1, Dox_200mg/kg, Mouse#19			SRSF1	Dox_200mg/kg, 1wk-ON/1wk-OFF	LIB083102	Spleen

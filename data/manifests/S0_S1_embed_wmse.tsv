@@ -1,0 +1,11 @@
+stratum	model	metric_col	n_conditions	n_donors	donors	median	mean	board
+S0_full	mean	wmse_mean	80	5	D2,D3,D4,D5,D6	1.360924434418381	1.5002021729999833	embed_wmse
+S0_full	additive	wmse_additive	80	5	D2,D3,D4,D5,D6	0.28673982039342083	0.41042591011017243	embed_wmse
+S0_full	ridge_delta	wmse_ridge_delta	80	5	D2,D3,D4,D5,D6	0.276366118700396	0.410975323896088	embed_wmse
+S0_full	embed_gene2vec	wmse_embed_gene2vec	80	5	D2,D3,D4,D5,D6	0.29410185024119667	0.4895252970824518	embed_wmse
+S0_full	embed_geneformer_v1	wmse_embed_geneformer_v1	80	5	D2,D3,D4,D5,D6	0.291166321928499	0.493185816718245	embed_wmse
+S1_excl_Fleischer_overlap_D2_test	mean	wmse_mean	71	4	D3,D4,D5,D6	1.4165385830287125	1.5387468920004266	embed_wmse
+S1_excl_Fleischer_overlap_D2_test	additive	wmse_additive	71	4	D3,D4,D5,D6	0.2686099559926181	0.39926084068593853	embed_wmse
+S1_excl_Fleischer_overlap_D2_test	ridge_delta	wmse_ridge_delta	71	4	D3,D4,D5,D6	0.2685526834883285	0.39997934844391236	embed_wmse
+S1_excl_Fleischer_overlap_D2_test	embed_gene2vec	wmse_embed_gene2vec	71	4	D3,D4,D5,D6	0.2856557582517808	0.4771152810528389	embed_wmse
+S1_excl_Fleischer_overlap_D2_test	embed_geneformer_v1	wmse_embed_geneformer_v1	71	4	D3,D4,D5,D6	0.2869906662802409	0.4821588682499597	embed_wmse

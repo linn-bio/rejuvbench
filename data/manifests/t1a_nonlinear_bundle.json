@@ -1,0 +1,176 @@
+{
+  "task": "T1a_nonlinear_baselines_D13.7",
+  "methods": {
+    "mlp_residual_pca": "2-layer ReLU MLP; input PCA(basal)+onehot(pert); predict PCA(delta); Adam+L2",
+    "rff_residual_pca": "Random Fourier features + multi-output ridge on same inputs"
+  },
+  "hp_log": [
+    {
+      "test_donor": "D2",
+      "mlp_hp": {
+        "hidden": 32,
+        "l2": 0.01,
+        "lr": 0.01
+      },
+      "mlp_inner_med": {
+        "0": 0.20770791913966238,
+        "1": 0.6721579526136594,
+        "2": 0.44510090457653606
+      },
+      "rff_hp": {
+        "n_feat": 128,
+        "alpha": 10.0,
+        "ls": 1.0
+      },
+      "rff_inner_med": {
+        "0": 0.2538491496980543,
+        "1": 0.16920151774161393,
+        "2": 0.18380612231834276
+      },
+      "n_genes": 5000,
+      "pca_k": 32
+    },
+    {
+      "test_donor": "D3",
+      "mlp_hp": {
+        "hidden": 64,
+        "l2": 0.01,
+        "lr": 0.005
+      },
+      "mlp_inner_med": {
+        "0": 0.3022462565954711,
+        "1": 0.2478688791692744,
+        "2": 0.20432730106412625
+      },
+      "rff_hp": {
+        "n_feat": 128,
+        "alpha": 10.0,
+        "ls": 1.0
+      },
+      "rff_inner_med": {
+        "0": 0.16759905851941392,
+        "1": 0.14014528530142126,
+        "2": 0.1493348502563481
+      },
+      "n_genes": 5000,
+      "pca_k": 32
+    },
+    {
+      "test_donor": "D4",
+      "mlp_hp": {
+        "hidden": 32,
+        "l2": 0.01,
+        "lr": 0.01
+      },
+      "mlp_inner_med": {
+        "0": 0.28938285431910354,
+        "1": 0.4073212729471827,
+        "2": 0.3008670298452474
+      },
+      "rff_hp": {
+        "n_feat": 128,
+        "alpha": 10.0,
+        "ls": 1.0
+      },
+      "rff_inner_med": {
+        "0": 0.1789120703320943,
+        "1": 0.14221765425219215,
+        "2": 0.14542504521959984
+      },
+      "n_genes": 5000,
+      "pca_k": 32
+    },
+    {
+      "test_donor": "D5",
+      "mlp_hp": {
+        "hidden": 64,
+        "l2": 0.01,
+        "lr": 0.005
+      },
+      "mlp_inner_med": {
+        "0": 0.2900261958386333,
+        "1": 0.36184702913822253,
+        "2": 0.23936771302864107
+      },
+      "rff_hp": {
+        "n_feat": 128,
+        "alpha": 10.0,
+        "ls": 1.0
+      },
+      "rff_inner_med": {
+        "0": 0.2067842717576705,
+        "1": 0.1760365417075024,
+        "2": 0.19017535511421976
+      },
+      "n_genes": 5000,
+      "pca_k": 32
+    },
+    {
+      "test_donor": "D6",
+      "mlp_hp": {
+        "hidden": 64,
+        "l2": 0.01,
+        "lr": 0.005
+      },
+      "mlp_inner_med": {
+        "0": 0.44056858318933306,
+        "1": 0.385859083361826,
+        "2": 0.2626937603343537
+      },
+      "rff_hp": {
+        "n_feat": 128,
+        "alpha": 10.0,
+        "ls": 1.0
+      },
+      "rff_inner_med": {
+        "0": 0.22564361949641584,
+        "1": 0.1828290834263686,
+        "2": 0.18741944034585115
+      },
+      "n_genes": 5000,
+      "pca_k": 32
+    }
+  ],
+  "summary": [
+    {
+      "method": "additive",
+      "median_wmse": 0.20196912534459247,
+      "mean_wmse": 0.23801353528939231,
+      "median_drf_vs_mean": 0.21741592004564206,
+      "n": 80,
+      "protocol": "per_fold_HVG_trainDEG_nestedCV_PCA32",
+      "rank": 1
+    },
+    {
+      "method": "mean",
+      "median_wmse": 0.2448884434163277,
+      "mean_wmse": 0.2879578297901043,
+      "median_drf_vs_mean": NaN,
+      "n": 80,
+      "protocol": "per_fold_HVG_trainDEG_nestedCV_PCA32",
+      "rank": 2
+    },
+    {
+      "method": "rff_residual_pca",
+      "median_wmse": 0.3361822699658319,
+      "mean_wmse": 1.1148644927681777,
+      "median_drf_vs_mean": -0.46278915500430057,
+      "n": 80,
+      "protocol": "per_fold_HVG_trainDEG_nestedCV_PCA32",
+      "rank": 3
+    },
+    {
+      "method": "mlp_residual_pca",
+      "median_wmse": 0.42574689345032457,
+      "mean_wmse": 0.544626040415292,
+      "median_drf_vs_mean": -0.4733439384785051,
+      "n": 80,
+      "protocol": "per_fold_HVG_trainDEG_nestedCV_PCA32",
+      "rank": 4
+    }
+  ],
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "numpy": "2.5.4",
+  "timestamp_utc": "2026-10-30T22:35:32.448950+00:00"
+}

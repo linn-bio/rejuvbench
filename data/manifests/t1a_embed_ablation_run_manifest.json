@@ -1,0 +1,28 @@
+{
+  "task": "T1a_embed_ablation",
+  "accession": "GSE325735",
+  "n_genes": 5000,
+  "n_condition_rows": 1360,
+  "methods": [
+    "additive",
+    "embed_gene2vec",
+    "embed_geneformer_v1",
+    "mean",
+    "random_gene2vec_s0",
+    "random_gene2vec_s1",
+    "random_gene2vec_s2",
+    "random_gene2vec_s3",
+    "random_gene2vec_s4",
+    "random_geneformer_v1_s0",
+    "random_geneformer_v1_s1",
+    "random_geneformer_v1_s2",
+    "random_geneformer_v1_s3",
+    "random_geneformer_v1_s4",
+    "ridge_delta",
+    "shuffle_gene2vec",
+    "shuffle_geneformer_v1"
+  ],
+  "timestamp_utc": "2026-10-30T22:29:20.607109+00:00",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41"
+}

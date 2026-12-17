@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/geo/GSE325735_human_raw_counts.txt.gz
+data/geo/GSE325735_human_raw_counts.txt.gz.part
+data/geo/runs/

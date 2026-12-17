@@ -1,0 +1,122 @@
+{
+  "obs": {
+    "donors": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "donor_diffs_vs_mean": [
+      0.0,
+      0.0,
+      0.0,
+      0.2777777777777778,
+      -0.375
+    ],
+    "wcb": {
+      "n_donors": 5,
+      "mean_diff": -0.01944444444444444,
+      "ci_low": -0.17545280265390187,
+      "ci_high": 0.13587259044830388,
+      "p_two_sided_wcb": 0.7798,
+      "n_boot": 9999,
+      "seed": 0,
+      "alpha": 0.05,
+      "weights": "Webb_6point",
+      "method": "wild_cluster_bootstrap_webb",
+      "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+    },
+    "note": "Descriptive CI only; no superiority claim."
+  },
+  "control": {
+    "donors": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "donor_diffs_vs_mean": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25
+    ],
+    "wcb": {
+      "n_donors": 5,
+      "mean_diff": 0.05,
+      "ci_low": -0.02348469228349534,
+      "ci_high": 0.12348469228349535,
+      "p_two_sided_wcb": 0.6678,
+      "n_boot": 9999,
+      "seed": 0,
+      "alpha": 0.05,
+      "weights": "Webb_6point",
+      "method": "wild_cluster_bootstrap_webb",
+      "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+    },
+    "note": "Descriptive CI only; no superiority claim."
+  },
+  "additive": {
+    "donors": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "donor_diffs_vs_mean": [
+      0.4444444444444444,
+      0.0,
+      0.4,
+      0.3333333333333333,
+      -0.5416666666666666
+    ],
+    "wcb": {
+      "n_donors": 5,
+      "mean_diff": 0.12722222222222224,
+      "ci_low": -0.17264914327124362,
+      "ci_high": 0.4250464243899922,
+      "p_two_sided_wcb": 0.5254,
+      "n_boot": 9999,
+      "seed": 0,
+      "alpha": 0.05,
+      "weights": "Webb_6point",
+      "method": "wild_cluster_bootstrap_webb",
+      "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+    },
+    "note": "Descriptive CI only; no superiority claim."
+  },
+  "ridge_delta": {
+    "donors": [
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ],
+    "donor_diffs_vs_mean": [
+      0.4444444444444444,
+      0.0,
+      0.4,
+      0.3333333333333333,
+      -0.5416666666666666
+    ],
+    "wcb": {
+      "n_donors": 5,
+      "mean_diff": 0.12722222222222224,
+      "ci_low": -0.17264914327124362,
+      "ci_high": 0.4250464243899922,
+      "p_two_sided_wcb": 0.5254,
+      "n_boot": 9999,
+      "seed": 0,
+      "alpha": 0.05,
+      "weights": "Webb_6point",
+      "method": "wild_cluster_bootstrap_webb",
+      "note": "Descriptive WCB p-values with G=5 remain coarse; primary claims use effect size + CI, not rejection at \u03b1=0.05."
+    },
+    "note": "Descriptive CI only; no superiority claim."
+  }
+}

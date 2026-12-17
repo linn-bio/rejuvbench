@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "path": "data/manifests/t1a_embed_pasta_per_condition.tsv",
+      "sha256": "ce163d55d984a7a3cbbce3546a4eabb6b5f52e67d5309bbffa21405439d0ef18",
+      "bytes": 19871
+    },
+    {
+      "path": "data/manifests/t1a_embed_wmse_per_condition.tsv",
+      "sha256": "0cea4406cddb2f3320018e5db99ee0fc8aeaf319d08c948f61e0bb7b54d9821f",
+      "bytes": 25203
+    },
+    {
+      "path": "data/manifests/t1a_embed_inference.json",
+      "sha256": "a684553c65a05f9c423f6ed1a352f0f65ad60531f596697deb99f7772efb6417",
+      "bytes": 77017
+    },
+    {
+      "path": "data/manifests/t1a_embed_pasta_summary.tsv",
+      "sha256": "3cf919cd5674c3089ddb1ae9133d9987892908cb02fc24b193c4167377c129bf",
+      "bytes": 301
+    },
+    {
+      "path": "data/manifests/t1a_embed_wmse_summary.tsv",
+      "sha256": "94f12ffc5f2d830e4ebe222b22727bc6200a769c4bd95d499825ee39ee9a057f",
+      "bytes": 300
+    },
+    {
+      "path": "data/manifests/t1a_embed_run_manifest.json",
+      "sha256": "e839529c24b5467266c6eba656300610885a8633c4006bcdc9bf9305a30aad41",
+      "bytes": 1875
+    },
+    {
+      "path": "third_party/gene2vec_pin/gene2vec_dim_200_iter_9.npz",
+      "sha256": "bf8c58959e7f16bb9451a591a83d4e0aa74393725fa473a3122ec12600b82ce3",
+      "bytes": 18329483
+    },
+    {
+      "path": "third_party/gene2vec_pin/SHA256SUMS",
+      "sha256": "80d0387df8970c9cd495b05de85ab1810f03c2c8504777b2da1a190fd9a1f752",
+      "bytes": 359
+    },
+    {
+      "path": "third_party/geneformer_pin/gene_token_embeddings_v1_10m.npz",
+      "sha256": "097cc192719ba5ad60da97430ab2672a617d6679c347b94c36c3e0179b89e107",
+      "bytes": 24364453
+    },
+    {
+      "path": "third_party/geneformer_pin/SHA256SUMS",
+      "sha256": "66ea5e89caa03d09a21a228e7fde62cfc975a019d2b9f3e598aed899430fb002",
+      "bytes": 99
+    },
+    {
+      "path": "third_party/gene_maps/ensembl_to_symbol_ncbi.tsv",
+      "sha256": "ea9338bec354b97b5a14ba38df107f71d9a3c95921f43045678f7be1ec5cb9bc",
+      "bytes": 920742
+    }
+  ]
+}

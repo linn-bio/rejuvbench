@@ -1,0 +1,62 @@
+{
+  "task": "T1a_embed_ridge",
+  "accession": "GSE325735",
+  "\u53e3\u5f84": "LODO; frozen gene emb + ridge decoder; WMSE on top-var genes; Pasta on pasta-gene universe",
+  "models": [
+    "mean",
+    "additive",
+    "ridge_delta",
+    "embed_gene2vec",
+    "embed_geneformer_v1"
+  ],
+  "embedding_stats_wmse_genes": {
+    "gene2vec": {
+      "kind": "gene2vec",
+      "dim": 200,
+      "n_genes": 5000,
+      "n_with_embedding": 3891,
+      "frac": 0.7782,
+      "pin": "third_party/gene2vec_pin/gene2vec_dim_200_iter_9.npz",
+      "license": "MIT (jingcheng-du/Gene2vec)"
+    },
+    "geneformer_v1": {
+      "kind": "geneformer_v1",
+      "dim": 256,
+      "n_genes": 5000,
+      "n_with_embedding": 4132,
+      "frac": 0.8264,
+      "pin": "third_party/geneformer_pin/gene_token_embeddings_v1_10m.npz",
+      "license": "Apache-2.0 (ctheodoris/Geneformer V1-10M token emb)"
+    }
+  },
+  "embedding_stats_pasta_genes": {
+    "gene2vec": {
+      "kind": "gene2vec",
+      "dim": 200,
+      "n_genes": 8113,
+      "n_with_embedding": 7695,
+      "frac": 0.9484777517564403,
+      "pin": "third_party/gene2vec_pin/gene2vec_dim_200_iter_9.npz",
+      "license": "MIT (jingcheng-du/Gene2vec)",
+      "track": "pasta_genes"
+    },
+    "geneformer_v1": {
+      "kind": "geneformer_v1",
+      "dim": 256,
+      "n_genes": 8113,
+      "n_with_embedding": 8112,
+      "frac": 0.9998767410329101,
+      "pin": "third_party/geneformer_pin/gene_token_embeddings_v1_10m.npz",
+      "license": "Apache-2.0 (ctheodoris/Geneformer V1-10M token emb)",
+      "track": "pasta_genes"
+    }
+  },
+  "n_conditions_wmse": 80,
+  "n_conditions_pasta": 80,
+  "n_genes_wmse": 5000,
+  "n_genes_pasta": 8113,
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "Linux-6.12.94+-x86_64-with-glibc2.41",
+  "numpy": "2.5.4",
+  "timestamp_utc": "2026-10-30T18:21:55.817905+00:00"
+}

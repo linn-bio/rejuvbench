@@ -1,0 +1,7 @@
+{
+  "task": "T1a_perfold_HVG_DEG_leakage",
+  "accession": "GSE325735",
+  "ranking_changed_vs_pooled_nested": true,
+  "n_condition_rows": 480,
+  "timestamp_utc": "2026-10-30T22:32:04.412717+00:00"
+}
